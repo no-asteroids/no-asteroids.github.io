@@ -1,0 +1,1773 @@
+[
+  {
+    "enabled": true,
+    "slug": "beginner-guide",
+    "pageType": "guide",
+    "navLabel": "Beginner Guide",
+    "title": "No Asteroids Beginner Guide (2026) – Your First Shift",
+    "description": "Finish your first No Asteroids shift: sign the contract, mine within your air limit, return with ore, sell your haul, and decide what to buy before day two.",
+    "navVisible": true,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Beginner Guide: Mine, Return, Sell, and Upgrade",
+      "lead": "Use this No Asteroids beginner guide to bring back a small first haul, sell it aboard the ship, and decide whether to spend the proceeds. Turn back with enough air for the trip home rather than mining until your air is nearly gone. Ship guns can fire while you dig, but a purchase won't fix a route that leaves you rushing back. Before you spend, ask whether the shift was cut short by the trip back or whether you had time to mine but brought back little. The walkthrough and comparison table below turn that distinction into a plan for day two."
+    },
+    "sections": [
+      {
+        "id": "check-your-controls-and-pick-a-short-first-route",
+        "heading": "Check Your Controls and Pick a Short First Route",
+        "intro": "No Asteroids supports full controller input, so choose the control method that lets you move and turn confidently. Before leaving the ship, spend a moment getting comfortable with basic movement and orientation. A short practice period can prevent a first trip from becoming a navigation problem once you are away from the starting point.",
+        "paragraphs": [
+          "Choose an initial dig location that you can recognize and retrace without guessing. Keep the first route compact, use visible landmarks where possible, and avoid extending the trip until you know how quickly the journey home uses your remaining air. For detailed keyboard, mouse, and controller layouts, see the dedicated No Asteroids controls guide."
+        ],
+        "table": {
+          "caption": "No Asteroids Beginner Guide at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Check Your Controls and Pick a Short First Route",
+              "No Asteroids supports full controller input, so choose the control method that lets you move and turn confidently."
+            ],
+            [
+              "Mine Within Your Air Limit, Return, and Sell Aboard the Ship",
+              "The main contract in No Asteroids gives you 90 in-game days to excavate 5,000,000 cubic meters of asteroid."
+            ],
+            [
+              "Compare a Tool Upgrade, a Ship Gun, and Saving Your Proceeds",
+              "Base your first purchase on what you want to change about the next shift, not just on the size of your first haul."
+            ],
+            [
+              "In Co-op, Call the Return Before Anyone Starts Another Dig",
+              "In an online co-op shift, agree on the return call before the crew leaves the ship."
+            ]
+          ]
+        },
+        "bullets": [
+          "Use a controller if its movement and turning feel more comfortable than mouse and keyboard.",
+          "Practice moving and turning before committing to the first excavation route.",
+          "Pick a nearby dig spot with a simple path back to the ship.",
+          "Treat the first trip as a route check as well as an ore run."
+        ]
+      },
+      {
+        "id": "mine-within-your-air-limit-return-and-sell-aboard-the-ship",
+        "heading": "Mine Within Your Air Limit, Return, and Sell Aboard the Ship",
+        "intro": "The main contract in No Asteroids gives you 90 in-game days to excavate 5,000,000 cubic meters of asteroid. For your first shift, start mining at a spot close enough to make the trip back straightforward. Pay attention to how long it takes to get there: that outbound trip gives you a rough starting point for estimating how much air to set aside for the way back.",
+        "paragraphs": [
+          "Check your remaining air before extending the dig. To decide whether to keep going, account for both the time you want to spend mining and the time you'll need to get back from wherever you stop. Leave a margin for a wrong turn or a slower return. If you can't fit the extra digging and the trip back into the air you have left, stop digging and head in with what you've collected.",
+          "Say you've mined a little ore near your return point and spot another place to dig farther out. Before moving, count the extra travel in both directions: you'll spend air getting to the new spot, and you'll have farther to go when you turn back. If there isn't room for both legs and another dig, skip the detour this time.",
+          "Return and board the ship first. Once you're aboard, sell the ore from your haul. Treat those as two separate steps: getting the ore onto the ship ends the trip, but the shift isn't finished until you've made the sale."
+        ]
+      },
+      {
+        "id": "compare-a-tool-upgrade-a-ship-gun-and-saving-your-proceeds",
+        "heading": "Compare a Tool Upgrade, a Ship Gun, and Saving Your Proceeds",
+        "intro": "Base your first purchase on what you want to change about the next shift, not just on the size of your first haul. A tool upgrade is an option for improving your own digging, while a ship gun can excavate alongside you. If you can't yet tell whether equipment held you back, keep the proceeds and use another shift to find out.",
+        "paragraphs": [
+          "Base your first purchase on what you want to change about the next shift, not just on the size of your first haul. A tool upgrade is an option for improving your own digging, while a ship gun can excavate alongside you. If you can't yet tell whether equipment held you back, keep the proceeds and use another shift to find out."
+        ],
+        "bullets": [
+          "Compare tool upgrades if you had a comfortable trip back but the digging itself felt slow. Think about the part of the shift you spent working the rock: if that's the part you'd most like to improve, start by looking at the tools rather than buying a ship gun by default.",
+          "Consider a ship gun if you'd rather add excavation alongside your own work. It can fire while you dig, so the reason to buy one is to have the ship contribute at the same time, not to change how your hand tool feels.",
+          "Save your proceeds if getting back took more of the shift than you expected. Try a closer dig spot on the next outing and see whether you get more time at the rock. That comparison can help you decide whether a purchase is worth making at all."
+        ]
+      },
+      {
+        "id": "in-co-op-call-the-return-before-anyone-starts-another-dig",
+        "heading": "In Co-op, Call the Return Before Anyone Starts Another Dig",
+        "intro": "In an online co-op shift, agree on the return call before the crew leaves the ship. Choose one player to watch the remaining air and route, then have everyone acknowledge the call before extending the dig. This matters because the departing lander is the team’s way home. A player who misses it blacks out and loses the cargo they were carrying.",
+        "paragraphs": [
+          "Use a simple sequence for the first trip. The caller announces that the crew is turning back, each miner confirms, and nobody begins a fresh tunnel after that confirmation. Players can still finish a short nearby action while the group is positioned to leave, but a new detour should wait for the next shift. Online co-op supports crews of up to eight, so a clear return call prevents one player’s extra dig from separating the group."
+        ],
+        "bullets": [
+          "Choose the return caller before departure.",
+          "Call the turn while everyone still has enough air to reach the lander.",
+          "Wait for each player to acknowledge the call.",
+          "Treat missing the lander as a cargo-losing failure, not a safe shortcut."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I know when to stop mining and head back?",
+        "answer": "Make the decision at the end of a dig, before committing to another. If getting back already feels like a close call with the air you have left, leave. A spot farther from the return point needs an earlier turnaround than a spot nearby, even if you'd collect the same amount of ore."
+      },
+      {
+        "question": "Where do I sell ore after my first shift?",
+        "answer": "Sell it aboard the ship. Think of the ore you bring back as cargo, not money you've already earned: returning with it gets you to the selling step. Make the sale before deciding what you can afford for the next shift."
+      },
+      {
+        "question": "Should I upgrade my pickaxe or buy a ship gun first?",
+        "answer": "Start with what you wanted to improve on the last run. A better tool is the option to compare if you want to improve your own digging. A ship gun is a different investment: it can fire while you're mining. If you spent the shift worrying about the return trip, try a shorter route before buying either."
+      },
+      {
+        "question": "What should I do on day two if I earned very little on day one?",
+        "answer": "Change one thing rather than trying to make up for the low sale with a longer trip. If air cut the first dig short, work closer to your return point. If you got back comfortably but barely dug, try spending more of the next outing at one spot instead of looking for another."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "co-op",
+      "plasma-cutter",
+      "walkthrough",
+      "pickaxe",
+      "achievements"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "co-op",
+    "pageType": "guide",
+    "navLabel": "Co-op",
+    "title": "No Asteroids Co-op (2026) – Host Saves and Crew Rules",
+    "description": "Set up No Asteroids co-op, check crew size and platform support, and learn who keeps the save, how shared spending works. Updated with full tables and tips.",
+    "navVisible": true,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Co-op Guide: Hosting, Shared Spending, and Lander Rules",
+      "lead": "No Asteroids co-op supports online crews of up to eight players, with cross-platform multiplayer listed on Steam. The host owns the campaign save, controls spending permissions, and shares ore proceeds with the crew. Players mine while their air lasts, return to the ship to sell ore, and can buy tools or ship guns that fire during mining. Missing the departing lander causes a blackout and cargo loss. The sections below explain setup, host ownership, shared spending, lander consequences, and the PC requirements that affect an online session."
+    },
+    "sections": [
+      {
+        "id": "online-co-op-setup-crew-size-and-cross-platform-support",
+        "heading": "Online Co-op Setup, Crew Size, and Cross-Platform Support",
+        "intro": "No Asteroids lets you take on the mining contract solo or with up to eight players in one online session. Count the host as one of those eight: if you're hosting, plan for up to seven friends. If more than eight people want to play at the same time, plan on separate crews.",
+        "paragraphs": [
+          "The contract is to dig out a five-million-cubic-meter asteroid before it hits Earth in 90 in-game days. You dig in first person, then sell the ore to fund equipment, including ship guns that help break up the asteroid while you work.",
+          "Everyone joining an online session needs an internet connection. Steam lists Cross-Platform Multiplayer but does not name the supported platform pairings. If your group uses different platforms, have one player from each platform try joining the same session before you schedule a full crew night. That way, you can settle compatibility before asking everyone to set aside time."
+        ],
+        "table": {
+          "caption": "No Asteroids Co-op at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Online Co-op Setup, Crew Size, and Cross-Platform Support",
+              "No Asteroids lets you take on the mining contract solo or with up to eight players in one online session."
+            ],
+            [
+              "Host Saves and Campaign Ownership When Players Rejoin",
+              "No Asteroids stores the co-op campaign in the host’s save."
+            ],
+            [
+              "Shared Wallet Rules for Ore Proceeds and Crew Spending",
+              "When you sell ore aboard the ship in No Asteroids co-op, the proceeds are shared by the crew."
+            ],
+            [
+              "Lander Departures, Blackouts, and Lost Cargo",
+              "If the lander leaves without you in No Asteroids co-op, you black out and lose the cargo you're carrying."
+            ],
+            [
+              "PC Requirements and Controller Preparation for Co-op",
+              "Before joining a No Asteroids co-op session, check the Windows minimums on the PC you plan to play on."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "host-saves-and-campaign-ownership-when-players-rejoin",
+        "heading": "Host Saves and Campaign Ownership When Players Rejoin",
+        "intro": "No Asteroids stores the co-op campaign in the host’s save. That makes the host the campaign owner for the group’s shared progress: the crew should return through the same host when it wants to continue the established session rather than assuming every player carries the campaign forward independently.",
+        "paragraphs": [
+          "For a changing group, confirm who will host before beginning a serious run and keep that player available for future sessions. A different player can still host a separate campaign, but the supplied game information does not establish automatic host handoffs, save transfer, or progress merging between campaigns. Treat each host’s save as its own return point, and make sure everyone understands which session they are joining before spending time or resources there."
+        ],
+        "bullets": [
+          "Use the original host when you want to resume the group’s existing campaign.",
+          "A new host should be treated as a separate campaign unless the game provides an in-game transfer option.",
+          "The host also controls spending permissions, so campaign ownership and group purchasing decisions remain connected."
+        ]
+      },
+      {
+        "id": "shared-wallet-rules-for-ore-proceeds-and-crew-spending",
+        "heading": "Shared Wallet Rules for Ore Proceeds and Crew Spending",
+        "intro": "When you sell ore aboard the ship in No Asteroids co-op, the proceeds are shared by the crew. Spending is a separate matter: the host controls who has permission to make purchases. Selling a haul does not, by itself, give that player permission to spend the proceeds.",
+        "paragraphs": [
+          "Decide what the next haul should pay for before anyone buys an upgrade. Better tools are an option for players doing the digging, while ship guns fire during excavation. If one player wants a tool and another wants a ship gun, agree on which purchase comes first before either player spends from the shared proceeds."
+        ],
+        "bullets": [
+          "At the start of the session, have the host tell the crew who can make purchases so everyone knows whom to ask for an upgrade.",
+          "If the crew is saving for a specific upgrade, name it before the next sale so a smaller purchase does not derail the plan."
+        ]
+      },
+      {
+        "id": "lander-departures-blackouts-and-lost-cargo",
+        "heading": "Lander Departures, Blackouts, and Lost Cargo",
+        "intro": "If the lander leaves without you in No Asteroids co-op, you black out and lose the cargo you're carrying. Don't count on a last-second pickup. Plan your return around the air you need to reach the lander from where you're digging, not just the air you have left for mining.",
+        "paragraphs": [
+          "Agree on a few short callouts before the crew splits up. Have one player call for a return and ask each teammate to reply, so the crew can tell who's still digging, who's on the way, and who's already aboard."
+        ],
+        "bullets": [
+          "Call “heading back” when you stop digging. If you're farther out than the rest of the crew, start back earlier.",
+          "If you're low on air or unsure of the way back, say so and give your last known location.",
+          "Say “aboard” only once you've boarded. If someone hasn't checked in, ask for them by name."
+        ]
+      },
+      {
+        "id": "pc-requirements-and-controller-preparation-for-co-op",
+        "heading": "PC Requirements and Controller Preparation for Co-op",
+        "intro": "Before joining a No Asteroids co-op session, check the Windows minimums on the PC you plan to play on. In Windows, open Settings, then System, then About to find your processor model, installed RAM, and system type. Check the free space on the drive where you plan to install the game.",
+        "paragraphs": [
+          "Steam lists full controller support, and mouse and keyboard are also an option. If you plan to use a controller, connect it before launching and check that it responds before the crew starts. Keep your mouse and keyboard handy while you check it. Each player needs an internet connection for online co-op."
+        ],
+        "bullets": [
+          "The game requires 64-bit Windows 10 and a 64-bit processor.",
+          "The listed minimum processors are the four-core Intel Core i5-7400 and AMD Ryzen 3 1200.",
+          "Your PC needs at least 8 GB of RAM.",
+          "Your GPU needs DirectX 11 support and 2 GB of video memory.",
+          "The installation requires 1 GB of available storage."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How many players can join a No Asteroids co-op crew?",
+        "answer": "A single online co-op crew can include up to eight players. The Steam listing describes the game as supporting online co-op for up to eight and also lists cross-platform multiplayer. Every player still needs an online connection for the multiplayer session."
+      },
+      {
+        "question": "Can Windows and Mac players join the same session?",
+        "answer": "Steam lists cross-platform multiplayer as a feature, but the supplied game information does not specify every supported operating-system combination. Windows minimum requirements are published, while a specific Windows-to-Mac pairing is not detailed in the available listing."
+      },
+      {
+        "question": "Can we continue the campaign if the original host is offline?",
+        "answer": "The campaign is stored in the host's save, so the host owns the persistent co-op progress. The available game description does not establish a separate shared save, automatic host transfer, or a way for another player to continue that campaign while the original host is offline."
+      },
+      {
+        "question": "Which purchases use the shared wallet, and which gear is personal?",
+        "answer": "The crew shares ore proceeds, and the host controls spending permissions. The game description mentions buying better tools and ship guns that fire while you dig, but it does not define a separate personal wallet or identify which individual items are exempt from shared spending."
+      },
+      {
+        "question": "What happens to a player and their ore if they miss the lander?",
+        "answer": "Missing the departing lander causes a blackout and cargo loss. That means a player who fails to return before departure loses the cargo associated with that missed pickup. The supplied details do not provide a separate rescue timer or a confirmed recovery method."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "walkthrough",
+      "beginner-guide",
+      "steam-deck",
+      "plasma-cutter",
+      "achievements"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "walkthrough",
+    "pageType": "guide",
+    "navLabel": "Walkthrough",
+    "title": "No Asteroids Walkthrough (2026) – 90-Day Campaign Plan",
+    "description": "Plan the full No Asteroids campaign around days left and rock remaining. Compare mining tools with ship guns, adjust your pace, and prepare for the finale.",
+    "navVisible": true,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Walkthrough: Plan the Full 90-Day Campaign",
+      "lead": "The No Asteroids walkthrough revolves around one measurable objective: remove 5,000,000 m³ before the 90-day contract ends. Track the rock remaining against the days left, then decide whether the next sale should fund mining equipment or ship guns that fire while you dig. Every shift also depends on air management, a safe return, and selling ore aboard the ship. The roadmap below organizes the campaign into early income, upgrade choices, pace checks, recovery decisions, and final-day priorities."
+    },
+    "sections": [
+      {
+        "id": "campaign-roadmap-track-rock-remaining-against-the-90-day-contract",
+        "heading": "Campaign Roadmap: Track Rock Remaining Against the 90-Day Contract",
+        "intro": "Divide the remaining asteroid volume by the number of in-game days left to find the average you need to remove each day. At the start, 5,000,000 m³ over 90 days works out to about 55,556 m³ per day. That’s a planning average, not a daily quota: a short day is manageable if later days make up the difference.",
+        "paragraphs": [
+          "Mine within your air supply, leaving enough for the trip back to the ship. Sell your ore aboard, then reinvest the proceeds in better mining tools or ship guns that fire while you dig. Use each sale as a reminder to check your pace, but measure contract progress in cubic meters removed, not in sale proceeds."
+        ],
+        "table": {
+          "caption": "No Asteroids Walkthrough at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Campaign Roadmap: Track Rock Remaining Against the 90-Day Contract",
+              "Divide the remaining asteroid volume by the number of in-game days left to find the average you need to remove each day."
+            ],
+            [
+              "Early Campaign: Turn Safe Ore Hauls Into Upgrade Funds",
+              "Use the opening shifts to learn how much excavation you can complete before returning to the ship, then make each sale part of a deliberate spending…"
+            ],
+            [
+              "Mid-Campaign: Decide Between Mining Tools and Ship Guns",
+              "Use the gap between your recent daily output and the pace you need for the remaining days to decide whether to spend."
+            ],
+            [
+              "Late Campaign: Protect the Finish and Plan What Follows",
+              "Before making a late purchase, compare the rock left on the contract with what you’ve been clearing on a typical shift."
+            ],
+            [
+              "Recovery Plans for Lost Hauls, Slow Progress, and Co-op Problems",
+              "Recalculate After a Cargo Loss"
+            ]
+          ]
+        },
+        "bullets": [
+          "After each sale, note the days left and subtract the volume excavated so far from 5,000,000 m³ to get the remaining volume.",
+          "For example, if 3,000,000 m³ remain with 50 days left, your new target average is 60,000 m³ per day. Compare it with what you’ve actually cleared per in-game day recently to decide whether your current pace is enough."
+        ]
+      },
+      {
+        "id": "early-campaign-turn-safe-ore-hauls-into-upgrade-funds",
+        "heading": "Early Campaign: Turn Safe Ore Hauls Into Upgrade Funds",
+        "intro": "Use the opening shifts to learn how much excavation you can complete before returning to the ship, then make each sale part of a deliberate spending cycle. The contract pays off through ore: sell what you bring back, review the next upgrade choice, and keep enough time in the campaign for the remaining 5,000,000 m³ target. The game confirms two ways to reinvest: improve mining tools or buy ship guns that fire while you dig.",
+        "paragraphs": [
+          "Choose the next purchase by asking what is slowing the next shift. If your priority is removing more rock, favor the mining side of the upgrade choices. If you want more ship-based firepower during excavation, consider guns. No specific prices, unlock levels, or universally best first purchase are confirmed, so check the available options aboard the ship and compare them with your current contract pace before spending."
+        ],
+        "bullets": [
+          "After each return, sell the ore before deciding how to reinvest.",
+          "Base the next purchase on the upcoming shift’s main need: excavation or ship-gun firepower.",
+          "Keep the contract’s remaining volume and days in view when judging whether a purchase supports your pace."
+        ]
+      },
+      {
+        "id": "mid-campaign-decide-between-mining-tools-and-ship-guns",
+        "heading": "Mid-Campaign: Decide Between Mining Tools and Ship Guns",
+        "intro": "Use the gap between your recent daily output and the pace you need for the remaining days to decide whether to spend. If you’re behind, look at where the shortfall comes from before buying. Mining tools improve the work you do by hand, while ship guns add firepower alongside it.",
+        "paragraphs": [
+          "After a purchase, compare the volume removed over a few similar days with your pre-upgrade pace. Judge the upgrade by how much closer it gets you to the required daily output before committing funds to a second purchase."
+        ],
+        "bullets": [
+          "Prioritize a mining tool if you’re spending your digging time steadily but removing too little rock by hand.",
+          "Prioritize a ship gun if your current tool is doing the job and you need more ship-based firepower while you dig.",
+          "Hold onto your proceeds if your current setup is keeping pace or neither purchase addresses what’s slowing you down."
+        ]
+      },
+      {
+        "id": "late-campaign-protect-the-finish-and-plan-what-follows",
+        "heading": "Late Campaign: Protect the Finish and Plan What Follows",
+        "intro": "Before making a late purchase, compare the rock left on the contract with what you’ve been clearing on a typical shift. If your current setup can finish with time to spare, put the remaining shifts into excavation. If the finish looks tight, consider an upgrade only if you can point to a specific bottleneck it will remove before the deadline. Judge the purchase by how much extra rock it can help clear in the shifts you have left.",
+        "paragraphs": [
+          "The developer estimates six to nine hours of play for the solo main contract. Use that range to plan your play sessions, not to judge your pace against the in-game deadline. Other clients offer jobs after the main contract, so finish the current job first and make your next spending decision once you know what the next client asks for."
+        ]
+      },
+      {
+        "id": "recovery-plans-for-lost-hauls-slow-progress-and-co-op-problems",
+        "heading": "Recovery Plans for Lost Hauls, Slow Progress, and Co-op Problems",
+        "intro": "Recalculate After a Cargo Loss",
+        "paragraphs": [
+          "A missed departing lander causes a blackout and cargo loss, so treat the failed trip as lost progress when checking the campaign pace. Recalculate the volume still required per remaining day, then use the next successful haul to restore the mining cycle. Keep the next return conservative until the crew has rebuilt its margin. The full No Asteroids co-op guide covers the multiplayer rules and hosting setup.",
+          "Coordinate Spending When the Host Controls Permissions",
+          "Online co-op supports up to eight players, but the crew shares ore proceeds and the host controls spending permissions. Agree on the next purchase before selling a haul so shared funds are directed toward the current campaign problem. The host save stores the campaign, making the host’s session the recovery point for the group. If players change hosts, confirm which save contains the active contract before continuing. This keeps lost cargo, remaining days, and upgrade decisions aligned across the crew."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I tell whether I am on pace to finish by day 90?",
+        "answer": "Subtract the volume already removed from 5,000,000 m³, then divide the remaining volume by the number of in-game days left. Compare that result with the average your recent shifts are producing. Recalculate after each sale or setback so your target reflects the current contract position."
+      },
+      {
+        "question": "When should I stop buying mining tools and put money into ship guns?",
+        "answer": "Use the purchase that addresses the current campaign gap. Mining tools affect the excavation side of the contract, while ship guns fire as you dig. If your required daily volume is rising, prioritize the option that can improve the next shifts without spending on equipment whose effect you cannot connect to the remaining target."
+      },
+      {
+        "question": "Can I recover if I am behind halfway through the campaign?",
+        "answer": "A recovery plan starts with a new calculation from the rock remaining and days left. In co-op, a missed departing lander causes a blackout and cargo loss, so the lost haul must be reflected in the new pace. Shared ore proceeds and host-controlled spending also make crew coordination important after a setback."
+      },
+      {
+        "question": "What should I prioritize with only a few days left?",
+        "answer": "Prioritize the contract volume still required and keep purchases tied to the remaining work. The main job is to excavate 5,000,000 m³ within 90 in-game days, so late spending should support the immediate finish. Save broader post-contract planning for the other client jobs available after the main contract."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "steam-deck",
+      "co-op",
+      "90-day",
+      "beginner-guide"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "steam-deck",
+    "pageType": "guide",
+    "navLabel": "Steam Deck",
+    "title": "No Asteroids Steam Deck (2026) – Status and Play Test",
+    "description": "Check the No Asteroids Steam Deck rating, then use a short play test to judge controller inputs, text size, frame pacing, and co-op before a full session.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Steam Deck Guide: How It Works & Best Tips",
+      "lead": "For No Asteroids Steam Deck compatibility, look for a Deck rating on the game's Steam page before planning a handheld session. Steam lists full controller support, but that label alone doesn't tell you whether the game launches, whether the text is easy to read, or how smoothly it runs. If you can launch it, try a short solo shift and see whether you can sell your first haul without reaching for a mouse. The checklist below separates what Steam lists from what to test yourself: button prompts, text size, frame pacing, battery drain, and joining a friend's game."
+    },
+    "sections": [
+      {
+        "id": "check-the-deck-rating-separately-from-the-windows-requirements",
+        "heading": "Check the Deck Rating Separately From the Windows Requirements",
+        "intro": "On the official No Asteroids Steam store page, look for the Steam Deck Compatibility badge. If Steam shows a rating, open its details and read any notes about extra setup or features that may not work as expected. If the page shows no rating, don't read that as either a green light or an Unsupported verdict.",
+        "paragraphs": [
+          "The PC requirements answer a different question. Steam lists 64-bit Windows 10, a four-core processor, 8 GB of RAM, and DirectX 11 graphics with 2 GB of video memory as minimums. Those are requirements for a Windows PC, not the results of a test on Valve's handheld.",
+          "Don't use the Windows spec list to decide whether to force a Proton version or to estimate a frame rate. If the Deck notes don't address launch or performance, look for a recent play test on your Deck model that shows whether the game reaches gameplay and how steadily it runs."
+        ],
+        "table": {
+          "caption": "No Asteroids Steam Deck at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Check the Deck Rating Separately From the Windows Requirements",
+              "On the official No Asteroids Steam store page, look for the Steam Deck Compatibility badge."
+            ],
+            [
+              "Test the Built-In Controls From Launch to Your First Ore Sale",
+              "If No Asteroids launches on your Deck, use a short solo shift to check the controls across menus, mining, and trading."
+            ],
+            [
+              "Try Joining Your Friend Before Committing to a Co-op Session",
+              "Steam lists No Asteroids as having Online Co-op and Cross-Platform Multiplayer."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "test-the-built-in-controls-from-launch-to-your-first-ore-sale",
+        "heading": "Test the Built-In Controls From Launch to Your First Ore Sale",
+        "intro": "If No Asteroids launches on your Deck, use a short solo shift to check the controls across menus, mining, and trading. Steam lists full controller support. The practical check is whether you can complete those actions comfortably with the built-in controls.",
+        "paragraphs": [
+          "Before leaving the ship, test movement and camera rotation separately, then try both together. Compare any displayed button prompts with the buttons that actually respond. Check whether you can read prompts at your usual handheld distance and turn the camera accurately enough to line up a mining action.",
+          "Keep the first trip short. Mine while watching your remaining air, return to the ship, and sell the ore. Ore sales fund better tools and ship guns that fire while you dig, so reaching the sale gives you a useful control checkpoint."
+        ],
+        "bullets": [
+          "Start from the opening menu and check selection, confirmation, and backing out wherever those actions are available.",
+          "During mining, check whether you can move, aim, and use your tool comfortably.",
+          "Complete the ore sale with the same controls, recording the first action that requires the touchscreen or mouse input."
+        ]
+      },
+      {
+        "id": "try-joining-your-friend-before-committing-to-a-co-op-session",
+        "heading": "Try Joining Your Friend Before Committing to a Co-op Session",
+        "intro": "Steam lists No Asteroids as having Online Co-op and Cross-Platform Multiplayer. The cross-platform label doesn't say whether a Steam Deck can join a Windows or Mac host, so don't use it alone to plan a crew session.",
+        "paragraphs": [
+          "Set aside a few minutes with the friend who will actually host. Both players need an internet connection. Use the devices and connections you plan to play on, and test with just the two of you before inviting the rest of the crew."
+        ],
+        "bullets": [
+          "Have your friend host while you join from the Deck. Check that you both load into the same game rather than stopping as soon as the session appears.",
+          "Leave while your friend keeps the session open, then try joining again. If either attempt fails, note whether you couldn't find the session, got an error while joining, or disconnected after loading in."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Does full controller support guarantee that I won't need a mouse on Deck?",
+        "answer": "Steam lists full controller support and accepts either a controller or a keyboard and mouse. That doesn't tell you whether every prompt matches the Deck's buttons. If a screen doesn't respond as expected, note whether the control itself fails or whether the prompt simply shows the wrong input."
+      },
+      {
+        "question": "Can I use the Windows minimums to pick a frame-rate target on Deck?",
+        "answer": "No. The listed minimums describe a Windows 10 system with 8 GB of RAM and a DirectX 11 graphics device with 2 GB of video memory. Those figures don't give you a handheld frame-rate target or tell you how evenly the game will deliver frames while you play."
+      },
+      {
+        "question": "Does a solo Deck test need an online co-op session?",
+        "answer": "No. The game supports solo play, so you can start by checking whether the menus, camera, and mining controls are comfortable without scheduling a session with friends. Save the connection check for a separate run: online co-op requires internet access, and a solo run won't show whether you can join your intended host."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "90-day",
+      "walkthrough",
+      "controls",
+      "co-op"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "90-day",
+    "pageType": "guide",
+    "navLabel": "90 Day",
+    "title": "No Asteroids 90 Days (2026) – Deadline and Shift Plan",
+    "description": "Learn what spends a day in No Asteroids, how to read the rock counter, and when to change your mining, upgrade, or co-op plan to stay on track for day 90.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids 90 Days: How the Contract Clock Works",
+      "lead": "The No Asteroids 90 days deadline is measured in game days, not real-world time. To judge whether you’re on track, read the days left alongside the rock left to clear, not the amount you earned from your last haul. Ore sales give you spending money, while the contract measures excavation in cubic meters. If you’re trying to tell when a day advances, note the day count before and after returning and again after selling. The table and steps below show what to record, how to interpret a change, and what to check differently in co-op."
+    },
+    "sections": [
+      {
+        "id": "the-contract-gives-you-90-in-game-days-to-clear-5-000-000-m",
+        "heading": "The Contract Gives You 90 In-Game Days to Clear 5,000,000 m³",
+        "intro": "The main No Asteroids contract gives you 90 in-game days to excavate 5,000,000 m³ from the asteroid before it hits Earth. You mine in first person while working through each outing, return to the ship, sell the ore, and use the proceeds to improve your equipment. Ship guns can fire as you dig, so sales support both excavation and defense during the contract.",
+        "paragraphs": [
+          "Keep these three readings separate when checking your progress. Days left show the remaining contract time. Rock left, measured in cubic meters, shows how much excavation remains. Money from ore sales shows your available spending funds. A profitable return can increase your balance without proving that you removed a specific amount of asteroid material. Likewise, a smaller sale can follow useful excavation if the haul was limited or some ore was lost.",
+          "Use the remaining volume and day count for campaign pacing. Keep equipment purchases tied to the work still ahead, since the contract is measured by excavation rather than cash earned. The full No Asteroids walkthrough covers longer-term route and spending decisions after you identify your current contract position."
+        ],
+        "table": {
+          "caption": "No Asteroids 90 Days at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "The Contract Gives You 90 In-Game Days to Clear 5,000,000 m³",
+              "The main No Asteroids contract gives you 90 in-game days to excavate 5,000,000 m³ from the asteroid before it hits Earth."
+            ],
+            [
+              "Check the Day Count Before Returning, After Boarding, and After Selling",
+              "Use the same day counter for each reading and compare neighboring checkpoints."
+            ],
+            [
+              "Track In-Game Days Separately From Solo Playtime",
+              "The developer estimates six to nine hours for the solo main contract."
+            ],
+            [
+              "Use One Campaign Record for Co-op Deadline Checks",
+              "Use the host’s campaign save as the reference for your crew’s deadline notes."
+            ]
+          ]
+        },
+        "bullets": [
+          "Contract target: clear 5,000,000 m³ within 90 in-game days.",
+          "Days left: check the deadline position.",
+          "Rock left: check the remaining excavation volume.",
+          "Ore-sale money: check funds available for tools and ship guns."
+        ]
+      },
+      {
+        "id": "check-the-day-count-before-returning-after-boarding-and-after-selling",
+        "heading": "Check the Day Count Before Returning, After Boarding, and After Selling",
+        "intro": "Use the same day counter for each reading and compare neighboring checkpoints. The exact trigger for advancing the day is unclear, but this routine can show whether the count changed before or after you got back aboard.",
+        "paragraphs": [
+          "If the count changes between the first two readings and stays the same after the sale, the change was already visible before you sold the ore. That does not prove boarding triggered it: you also traveled back between those readings. If only the last reading differs, the change showed up during the onboard interval, which includes the sale and anything else you did before checking. If you miss a reading, compare the ones you have and treat the gap as a wider window."
+        ],
+        "bullets": [
+          "Before heading back, jot down the day count if it is visible and you have air to spare. If air is low, return immediately and skip this reading.",
+          "Once you are safely aboard, check the count at the first opportunity before selling your ore. This gives you a reading that separates the return from the sale.",
+          "Check again as soon as the onboard sale is finished, before moving on to another task."
+        ]
+      },
+      {
+        "id": "track-in-game-days-separately-from-solo-playtime",
+        "heading": "Track In-Game Days Separately From Solo Playtime",
+        "intro": "The developer estimates six to nine hours for the solo main contract. That estimate describes the expected playtime for completing the contract. The 90-day limit is measured within the game, so keep elapsed playtime and the displayed day count as separate entries when recording a session.",
+        "paragraphs": [
+          "Use a short session note with the following fields. Copy the day display consistently so you can compare the start and end readings directly."
+        ],
+        "bullets": [
+          "Time played during this session, recorded in real-world hours and minutes.",
+          "Day count at the start, copied from the campaign display.",
+          "Day count at the end, using the same display.",
+          "Volume left at the end, recorded in cubic meters."
+        ]
+      },
+      {
+        "id": "use-one-campaign-record-for-co-op-deadline-checks",
+        "heading": "Use One Campaign Record for Co-op Deadline Checks",
+        "intro": "Use the host’s campaign save as the reference for your crew’s deadline notes. No Asteroids supports online co-op for up to eight players, and campaign progress is stored in the host’s save. Write down which host and campaign each set of readings belongs to so the crew can keep its comparisons consistent.",
+        "paragraphs": [
+          "Agree on one person to record the readings and one checkpoint in the return routine, such as after boarding. Compare that checkpoint across outings within the same campaign. If someone reads the counter at a different point, include that detail beside the entry so the group can distinguish the observations.",
+          "Missing the departing lander causes a blackout and cargo loss. Record a missed pickup separately from the day-count readings, since a lost haul alone does not establish when the clock advanced."
+        ],
+        "bullets": [
+          "Keep the host, campaign, return checkpoint, and before-and-after day counts together in each entry.",
+          "Add cargo-loss incidents as separate notes, then check the displayed day count before drawing conclusions about the deadline."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Why did I sell a good haul without reducing the remaining volume much?",
+        "answer": "A profitable haul shows how much the ore you brought back was worth, not how many cubic meters you cleared. To judge that outing against the deadline, compare the remaining asteroid volume before and after the dig. Use the sale total for your spending decision, not as a substitute for that comparison."
+      },
+      {
+        "question": "Can a missed co-op pickup cost the crew its ore?",
+        "answer": "The player left behind blacks out and loses the cargo they were carrying. That is different from losing proceeds the crew already shares from completed sales. If you’re tracking what an outing earned, count what actually made it back and was sold, not everything the crew collected before departure."
+      },
+      {
+        "question": "Are there more jobs after the main 90-day contract?",
+        "answer": "Other clients offer jobs after the main contract, so the asteroid deadline applies to the main assignment rather than defining the length of all the work in the game. Treat later jobs as separate assignments, not as extra days to budget for finishing the original contract."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "controls",
+      "steam-deck",
+      "core",
+      "walkthrough"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "achievements",
+    "pageType": "database",
+    "navLabel": "Achievements",
+    "title": "No Asteroids Achievements – All Steam Unlocks (2026)",
+    "description": "Track No Asteroids Steam achievements in one checklist, reveal spoilers when you want them, and check tricky unlocks, mode rules, or missing Steam credit.",
+    "navVisible": true,
+    "parentSlug": "",
+    "hero": {
+      "eyebrow": "Database",
+      "heading": "No Asteroids Achievements Guide: Locations, Requirements & Rewards",
+      "lead": "Steam lists support for No Asteroids achievements; start with the game's achievement list in your Steam Library if it is available to you. The store badge confirms support, but it does not give you a count or tell you what each unlock requires. Copy the exact wording of any visible requirement into a personal checklist and mark whether Steam shows it as earned. Leave hidden descriptions unopened if you want to avoid spoilers. The checklist below helps you sort remaining goals by when to attempt them and keep co-op campaign progress separate from individual Steam credit."
+    },
+    "sections": [
+      {
+        "id": "build-your-checklist-from-the-steam-achievement-list",
+        "heading": "Build Your Checklist From the Steam Achievement List",
+        "intro": "Look for the Steam Achievements badge in the Features section of the official No Asteroids Steam store listing. To check individual unlocks, sign in to the Steam account you play on, select No Asteroids in your Library, and open its achievement list if it is available. Use your Library entry, not the store badge, to fill in your checklist.",
+        "paragraphs": [
+          "Paste this blank template into a spreadsheet or recreate the four columns in a notebook. Add a row for each achievement you want to track.",
+          "Achievement name\tVisible requirement\tSteam status\tNext action"
+        ],
+        "table": {
+          "caption": "No Asteroids Achievements at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Build Your Checklist From the Steam Achievement List",
+              "Look for the Steam Achievements badge in the Features section of the official No Asteroids Steam store listing."
+            ],
+            [
+              "Keep Spoilers Out of Your Working Checklist",
+              "Keep the checklist you use during a run separate from any notes that reveal a hidden requirement."
+            ],
+            [
+              "Sort Unlocks by When the Requirement Says to Attempt Them",
+              "Use the timing in each visible achievement requirement to decide what to attempt next."
+            ],
+            [
+              "Check Equipment and Cargo Before Repeating an Attempt",
+              "If the description names a particular tool or action, separate the equipment you need from the step that completes the goal."
+            ],
+            [
+              "Track Co-op Campaign Progress Separately From Steam Credit",
+              "The No Asteroids co-op campaign is stored in the host's save."
+            ]
+          ]
+        },
+        "bullets": [
+          "Under Achievement name, enter the title as Steam displays it so you can match the row to the right entry later.",
+          "Under Visible requirement, keep any location, condition, or qualifier that appears in the description. Leave the cell empty if the description is hidden.",
+          "Under Steam status, record whether your account shows the achievement as unlocked. After an attempt, check the same entry before changing its status.",
+          "Under Next action, write one concrete step from the visible requirement. If the description gives you no action to take, leave that cell blank rather than guessing."
+        ]
+      },
+      {
+        "id": "keep-spoilers-out-of-your-working-checklist",
+        "heading": "Keep Spoilers Out of Your Working Checklist",
+        "intro": "Keep the checklist you use during a run separate from any notes that reveal a hidden requirement. If a visible description gives away a story outcome or a location you would rather discover on your own, use a short personal label in your working list and keep the full wording in a separate note. That way, you can review your next goal without rereading a spoiler every time.",
+        "paragraphs": [
+          "In co-op, ask before reading a description aloud or pasting it into crew chat. If only one player wants the details, agree on the immediate task instead of sharing why it matters. After the session, share the result only with the players who asked to see it."
+        ]
+      },
+      {
+        "id": "sort-unlocks-by-when-the-requirement-says-to-attempt-them",
+        "heading": "Sort Unlocks by When the Requirement Says to Attempt Them",
+        "intro": "Use the timing in each visible achievement requirement to decide what to attempt next. The main contract in No Asteroids gives you 90 in-game days to excavate a 5,000,000-cubic-meter asteroid, and other clients offer jobs afterward. That deadline applies to the contract; it does not tell you whether an achievement can be missed or earned on a later job.",
+        "paragraphs": [
+          "Before combining attempts, check that every condition can be met on the same job and in the required order. Two goals that call for the same action still need separate attempts if they specify different contracts. If the conditions do fit together, do the one with the earlier cutoff first."
+        ],
+        "bullets": [
+          "Attempt it during the current contract if the description names that contract or sets a cutoff you have not reached. Write the cutoff next to the goal so you know when to prioritize it.",
+          "Revisit it later if the description names a job or prerequisite you have not reached. Note what needs to happen before you try it rather than assuming any later job will count.",
+          "Leave the timing open if the description names an action but gives no stage or cutoff. If the action fits what you already plan to do, try it then without assuming it has to happen before the contract ends."
+        ]
+      },
+      {
+        "id": "check-equipment-and-cargo-before-repeating-an-attempt",
+        "heading": "Check Equipment and Cargo Before Repeating an Attempt",
+        "intro": "If the description names a particular tool or action, separate the equipment you need from the step that completes the goal. Players can sell ore aboard the ship and use the proceeds to buy better tools or ship guns. In co-op, the host controls spending permissions, so agree on who will handle a required purchase before starting the attempt. Being able to buy the equipment and using it as described are two different checks.",
+        "paragraphs": [
+          "If you are retracing a run that involved bringing ore back, note whether the cargo made it aboard. Missing the departing lander causes a blackout and cargo loss. That gives you a concrete difference to check if the description calls for returning or selling ore rather than simply mining it."
+        ]
+      },
+      {
+        "id": "track-co-op-campaign-progress-separately-from-steam-credit",
+        "heading": "Track Co-op Campaign Progress Separately From Steam Credit",
+        "intro": "The No Asteroids co-op campaign is stored in the host's save. For each group achievement attempt, use a Crew Action column for what the group actually completed and a separate Steam Result column for each participant. That way, you can see who still has an achievement left to earn without treating a completed campaign milestone as credit for the whole crew.",
+        "paragraphs": [
+          "The No Asteroids co-op campaign is stored in the host's save. For each group achievement attempt, use a Crew Action column for what the group actually completed and a separate Steam Result column for each participant. That way, you can see who still has an achievement left to earn without treating a completed campaign milestone as credit for the whole crew."
+        ],
+        "bullets": [
+          "Before the attempt, note who is hosting and who is taking part. Have each participant check their own Steam account so you can distinguish an achievement they already had from one earned during the session.",
+          "After the attempt, write down what happened in the Crew Action column, including whether the crew finished the intended action or stopped partway through.",
+          "Have each player check the achievement again on their own Steam account. Record what each player sees in their Steam Result column and leave any unchecked result blank.",
+          "If the results differ, keep both entries as shown. One group's attempt does not establish whether an achievement is host-only, whether guests can earn it, or whether it requires a particular mode."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What should I check if I met an unlock condition but Steam did not award it?",
+        "answer": "Break the Steam description into separate requirements and check each against the run. For example, if it specifies both an action and when to do it, completing the action at another point is not the same attempt. When you retry, change the step that differed first so you can tell what made the two runs different."
+      },
+      {
+        "question": "What is the fastest way to check my No Asteroids achievements?",
+        "answer": "Open the No Asteroids entry in your Steam Library on the account you played on, then look for the achievement you just attempted. Check that one entry before updating the rest of your checklist. The Steam store badge indicates achievement support, not whether your account earned a specific unlock."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "controls",
+      "90-day",
+      "core",
+      "steam-deck"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "controls",
+    "pageType": "guide",
+    "navLabel": "Controls",
+    "title": "No Asteroids Controls (2026) – PC and Gamepad Guide",
+    "description": "Look up No Asteroids controls for PC, Mac, and gamepads. Check surface mining, ore terminal inputs, and settings for stick sensitivity, inversion, and rumble.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Controls: Keyboard, Mouse, and Controller Layouts",
+      "lead": "No Asteroids controls support mouse and keyboard on Windows, and Steam lists full controller support. For a specific action, follow the prompt on your screen if one appears rather than assuming a default key or button. Start by checking movement and camera control separately so you can tell which input is giving you trouble. If you can move but a mining or selling action does not respond, check that action on its own before changing your setup. The table and steps below separate device checks, mining and selling inputs, and co-op purchase permissions."
+    },
+    "sections": [
+      {
+        "id": "check-keyboard-movement-and-mouse-look-on-windows",
+        "heading": "Check Keyboard Movement and Mouse Look on Windows",
+        "intro": "Keyboard movement: With the game window active and the mouse still, try a movement input from a spot with room to move. Watch your position relative to a nearby landmark. If the camera turns with the mouse but your position never changes, check whether the same key registers in a Windows text field.",
+        "paragraphs": [
+          "Mouse look: Take your hand off the keyboard and move the mouse sideways, then up and down. The view should turn without your character taking a step. If walking works but the view stays fixed, check whether the mouse moves the Windows pointer, then return to the game and try again with the game window active.",
+          "Steam lists mouse and keyboard support for Windows but does not give the default movement keys. Once both inputs respond on their own, take a few steps while turning toward the landmark. If one input stops responding, stop and retry that input on its own before changing anything."
+        ],
+        "table": {
+          "caption": "No Asteroids Controls at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Check Keyboard Movement and Mouse Look on Windows",
+              "Keyboard movement: With the game window active and the mouse still, try a movement input from a spot with room to move."
+            ],
+            [
+              "Check Controller Response Before Troubleshooting Button Prompts",
+              "Steam lists No Asteroids as having full controller support, but that label does not tell you which button performs a particular action."
+            ],
+            [
+              "Test Mining on the Asteroid and Selling Aboard the Ship",
+              "In No Asteroids, you mine ore while your air lasts, sell it aboard the ship, and reinvest the proceeds in better tools or ship guns."
+            ],
+            [
+              "Check Co-op Spending Permission Before Changing Your Controls",
+              "If a purchase fails after an ore sale, first check whether your input still selects or activates other actions."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "check-controller-response-before-troubleshooting-button-prompts",
+        "heading": "Check Controller Response Before Troubleshooting Button Prompts",
+        "intro": "Steam lists No Asteroids as having full controller support, but that label does not tell you which button performs a particular action. Before trying to match a button symbol, check whether the game responds to the controller at all.",
+        "paragraphs": [
+          "Set the keyboard and mouse aside and try moving or turning the camera with the controller. Watch for an on-screen response. If either action works, keep using the controller and return to the specific action that gave you trouble. If a prompt appears there, compare its symbol with the markings on your controller. When you find a match, use that control and watch for the result you expected."
+        ],
+        "bullets": [
+          "If neither movement nor camera look responds, check that your computer recognizes the controller, then repeat the same test before troubleshooting individual buttons.",
+          "If the controller responds but the symbol looks unfamiliar, do not assume the controller has stopped working. Check the markings rather than guessing from button position alone.",
+          "If the matching control does not produce the expected result, repeat the movement or camera test. If it still works, focus on the specific action rather than troubleshooting the entire controller."
+        ]
+      },
+      {
+        "id": "test-mining-on-the-asteroid-and-selling-aboard-the-ship",
+        "heading": "Test Mining on the Asteroid and Selling Aboard the Ship",
+        "intro": "In No Asteroids, you mine ore while your air lasts, sell it aboard the ship, and reinvest the proceeds in better tools or ship guns.",
+        "paragraphs": [
+          "On the asteroid, pick a spot to dig and try one deliberate mining action while you still have enough air to return. If a mining prompt appears, use the input it shows. Check whether your tool responds and whether you get ore. Those are separate checks: a tool that responds without yielding ore is different from a tool that does not respond at all.",
+          "Once aboard the ship, check that you brought back ore before testing the sale. If a sell prompt appears, use the input shown there rather than assuming the mining input also sells. Try the sale on its own so you can tell whether that interaction responds."
+        ],
+        "bullets": [
+          "If your tool does not respond on the asteroid, check the mining prompt if one is visible and retry once only if you still have enough air to return.",
+          "If you return without ore, there is nothing to sell. Bring back ore before using the sale to judge whether the input works.",
+          "If you have ore aboard the ship but the sale does not respond, check that any prompt you are following is for selling, then retry that action without changing your mining input."
+        ]
+      },
+      {
+        "id": "check-co-op-spending-permission-before-changing-your-controls",
+        "heading": "Check Co-op Spending Permission Before Changing Your Controls",
+        "intro": "If a purchase fails after an ore sale, first check whether your input still selects or activates other actions. If those work, ask the host whether you have permission to spend. In online co-op, the crew shares ore proceeds, while the host controls spending permissions, so a successful sale does not mean every player can make purchases. If other actions also fail, check the control response separately before treating the purchase as a permissions issue.",
+        "paragraphs": [
+          "If a purchase fails after an ore sale, first check whether your input still selects or activates other actions. If those work, ask the host whether you have permission to spend. In online co-op, the crew shares ore proceeds, while the host controls spending permissions, so a successful sale does not mean every player can make purchases. If other actions also fail, check the control response separately before treating the purchase as a permissions issue."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where do I sell ore when playing with a controller?",
+        "answer": "Bring the ore back aboard the ship to sell it. If the game displays an interaction prompt there, use that prompt to identify the input for the sale. A button that works for mining on the asteroid is not a reliable shortcut for identifying the ship interaction."
+      },
+      {
+        "question": "What should I check if my Steam Deck buttons do not match the on-screen prompts?",
+        "answer": "If you are already running the game on Deck, check whether the built-in controls get any response before focusing on a single prompt. If movement or camera look works, note the exact action and symbol that seem mismatched. Steam's full controller support label does not tell you which physical Deck button a prompt refers to."
+      },
+      {
+        "question": "Do I need to join an online session to practice the controls?",
+        "answer": "You can practice in single-player. Use a solo session to compare mouse and keyboard with a controller without asking a crew to wait while you switch inputs. Test the same action with each device so you can compare the response without also changing what you are doing in the game."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "core",
+      "90-day",
+      "endings",
+      "steam-deck"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "core",
+    "pageType": "guide",
+    "navLabel": "Core",
+    "title": "No Asteroids Core (2026) – Dig Routes and Volume Guide",
+    "description": "Plan a route toward the No Asteroids core, read the remaining-volume counter, and decide when to cut a new path or switch from hand tools to ship guns.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Core Guide: How It Works & Best Tips",
+      "lead": "The No Asteroids core is best treated as a destination for a dig route, not as an item to collect. Steam describes the contract in terms of asteroid volume removed and does not identify a separate objective at the center. Before extending a shaft, check that you can retrace it with air to spare. Compare rock removed separately from ore hauled back, since a profitable trip does not necessarily clear more rock. The route table and steps below help you decide when to keep digging, move to a shallower face, or try a ship gun."
+    },
+    "sections": [
+      {
+        "id": "the-contract-measures-excavation-not-how-deep-you-dig",
+        "heading": "The Contract Measures Excavation, Not How Deep You Dig",
+        "intro": "The main contract in No Asteroids asks you to remove 5,000,000 m³ of rock. That figure measures volume. The asteroid's core, in the geographic sense, tells you where you are within the rock, not how much of it you've removed. You can reach a new depth while leaving most of the surrounding rock intact.",
+        "paragraphs": [
+          "Picture a narrow shaft that runs toward the center and a broad excavation just below the surface. The shaft goes farther in, but the shallow excavation can remove more rock by clearing a wider area. When choosing where to dig next, compare how much solid rock you could remove by widening the current face versus extending the shaft. Use depth to describe the route and volume to judge the work.",
+          "For the deadline, see the 90-day contract guide."
+        ],
+        "table": {
+          "caption": "No Asteroids Core at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "The Contract Measures Excavation, Not How Deep You Dig",
+              "The main contract in No Asteroids asks you to remove 5,000,000 m³ of rock."
+            ],
+            [
+              "Try a Ship Gun When the Digging Is the Bottleneck",
+              "You can spend the proceeds from selling ore on ship guns that fire while you dig."
+            ],
+            [
+              "Split Co-op Routes Only After Agreeing on the Way Back",
+              "Missing the departing lander in No Asteroids means blacking out and losing the cargo you're carrying."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "try-a-ship-gun-when-the-digging-is-the-bottleneck",
+        "heading": "Try a Ship Gun When the Digging Is the Bottleneck",
+        "intro": "You can spend the proceeds from selling ore on ship guns that fire while you dig. Before buying one for a deep route, ask what cuts your digging time short: slow progress at the rock face, or the air you spend getting there and back? On your next shift, notice how much time you actually get to dig before you need to turn around.",
+        "paragraphs": [
+          "You can spend the proceeds from selling ore on ship guns that fire while you dig. Before buying one for a deep route, ask what cuts your digging time short: slow progress at the rock face, or the air you spend getting there and back? On your next shift, notice how much time you actually get to dig before you need to turn around."
+        ],
+        "bullets": [
+          "If you get plenty of time at the face but clear little rock, try the gun on a route you already know. Use the same hand tool, work a comparable stretch, and leave yourself the same air margin for the return. Compare how much rock you cleared with the earlier shift before changing anything else.",
+          "If you barely start digging before it's time to head back, try working a face closer to the entrance before spending your ore proceeds. Keep your equipment unchanged for that shift. If the shorter walk gives you enough extra digging time to clear more rock, stick with the shorter route for now."
+        ]
+      },
+      {
+        "id": "split-co-op-routes-only-after-agreeing-on-the-way-back",
+        "heading": "Split Co-op Routes Only After Agreeing on the Way Back",
+        "intro": "Missing the departing lander in No Asteroids means blacking out and losing the cargo you're carrying. Before splitting up, agree on which passage leads from the shared junction back to the lander. Have each miner describe their branch using something the rest of the crew can see.",
+        "paragraphs": [
+          "For example, at a fork, one miner could take the opening beside a sloped wall while another takes the wider passage. Use those features to describe the routes from the shared junction, where everyone has the same point of reference.",
+          "For hosting and the full lander rules, see the No Asteroids co-op guide."
+        ],
+        "bullets": [
+          "Retrace your branch once before digging farther, all the way back to the lander. That gives you a better sense of how much time to leave for the return.",
+          "Tell the crew if the trip back takes longer than expected. Turn back earlier on that branch next time, or work closer to the junction."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Do I have to reach the center of the asteroid to clear the contract?",
+        "answer": "Steam lists a target of 5,000,000 cubic meters excavated. That objective tells you how much rock to remove, not where to finish digging. Treat a trip toward the center as one possible route: a productive face closer to your return path still serves the stated excavation goal."
+      },
+      {
+        "question": "How can I tell whether a deep shaft is worth another shift?",
+        "answer": "Check how much of your air-limited trip is spent moving through rock you already cleared. If you reach the working face with little time left to dig before turning back, try a closer face next shift. A shaft can be worth revisiting for ore even when it is a poor choice for removing rock quickly."
+      },
+      {
+        "question": "How can a co-op crew split routes without losing track of the way back?",
+        "answer": "At a fork, have each miner describe their exit from their own side of the junction before going farther. The turn that looked obvious on the way in may look different on the way out. If someone cannot describe their return, regroup rather than risk having them miss the lander and lose their cargo."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "endings",
+      "controls",
+      "gameplay",
+      "90-day"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "endings",
+    "pageType": "guide",
+    "navLabel": "Endings",
+    "title": "No Asteroids Endings (2026) – Day 90 and New Game+",
+    "description": "Compare No Asteroids day 90 outcomes by remaining rock, check special endings, and see what carries into New Game+ or unlocks in post-contract client jobs.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Endings: Day 90 Outcomes, Client Jobs, and New Game+",
+      "lead": "For players looking up No Asteroids endings, the confirmed next step after the main contract is more work from other clients. The exact Day 90 outcomes and what carries into New Game+ are unclear. Use the excavation target to judge how much work remains, not to predict which ending you’ll see. If you’re finishing in co-op, check progress in the host’s campaign. The table and checklist below separate the deadline, the campaign record, and the client work that follows the contract."
+    },
+    "sections": [
+      {
+        "id": "day-90-is-the-contract-deadline-not-an-ending-threshold",
+        "heading": "Day 90 Is the Contract Deadline, Not an Ending Threshold",
+        "intro": "Before your final mining trip in No Asteroids, write down the current in-game day and the volume of rock left to excavate. The day tells you how close you are to the deadline; the remaining volume tells you how much of the job is still unfinished. Take both readings at the same point in the run so they describe the same stage of the contract.",
+        "paragraphs": [
+          "During the contract, you mine while your air lasts, sell ore aboard the ship, and put the proceeds toward better tools or ship guns that fire while you dig. If time is short, use the rock left to judge how much digging you still need, rather than using the value of your latest haul as a measure of progress.",
+          "The exact Day 90 outcomes are unclear, so don't treat a particular amount of rock left as the trigger for a specific ending."
+        ],
+        "table": {
+          "caption": "No Asteroids Endings at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Day 90 Is the Contract Deadline, Not an Ending Threshold",
+              "Before your final mining trip in No Asteroids, write down the current in-game day and the volume of rock left to excavate."
+            ],
+            [
+              "Other Clients Offer Work After the Main Contract",
+              "The main contract is estimated to take six to nine hours when played solo."
+            ],
+            [
+              "The Host’s Save Holds the Co-op Campaign",
+              "Before the final session, agree on which campaign your crew wants to finish and ask the player who owns that save to host."
+            ],
+            [
+              "Check Steam Achievements Separately From the Campaign Outcome",
+              "No Asteroids supports Steam achievements."
+            ]
+          ]
+        },
+        "bullets": [
+          "The contract gives you 90 in-game days to excavate the asteroid.",
+          "The excavation goal is 5,000,000 m³ of rock, not a target for ore sales.",
+          "The remaining volume is the amount you still need to dig to meet that goal."
+        ]
+      },
+      {
+        "id": "other-clients-offer-work-after-the-main-contract",
+        "heading": "Other Clients Offer Work After the Main Contract",
+        "intro": "The main contract is estimated to take six to nine hours when played solo. After that contract, other clients offer additional jobs, so reaching the end of the asteroid assignment leads into another set of tasks rather than automatically answering every New Game+ question. Treat each offer as its own job and record its details before accepting it.",
+        "paragraphs": [
+          "Use a simple comparison checklist when several client offers are available. First, note the objective so you know what type of work the job requires. Next, check any listed requirements and confirm that your current tools, ship equipment, or campaign situation can meet them. Finally, record the stated payout before choosing. This gives you a clear basis for deciding which contract to take and helps prevent the client list from becoming confused with the main campaign result.",
+          "Client work and New Game+ should be tracked as separate questions. Completing a post-contract job may tell you what work is available next, while it does not by itself establish whether gear, money, equipment, or other progress carries into a new campaign. Keep your notes focused on the offer you accepted, its requirements, and its payout as you continue.",
+          "The game does not provide a confirmed list of every post-contract client job or a complete carryover breakdown here, so check the job details shown in your current campaign before committing."
+        ],
+        "bullets": [
+          "Write down each client job’s objective before accepting it.",
+          "Check the requirements against your current equipment and campaign position.",
+          "Compare the stated payout with the work required.",
+          "Record post-contract jobs separately from New Game+ carryover questions."
+        ]
+      },
+      {
+        "id": "the-host-s-save-holds-the-co-op-campaign",
+        "heading": "The Host’s Save Holds the Co-op Campaign",
+        "intro": "Before the final session, agree on which campaign your crew wants to finish and ask the player who owns that save to host. If two friends have hosted on different nights, pick the run you meant to finish rather than joining whichever lobby opens first.",
+        "paragraphs": [
+          "If you’re checking the campaign after the session, ask the original host to reopen the same save. If the group left off somewhere different from where you remember, check whose save you’re looking at before assuming progress was lost. Another crewmate’s campaign won’t tell you where the original group run ended."
+        ]
+      },
+      {
+        "id": "check-steam-achievements-separately-from-the-campaign-outcome",
+        "heading": "Check Steam Achievements Separately From the Campaign Outcome",
+        "intro": "No Asteroids supports Steam achievements. If you're finishing the main contract with a particular achievement in mind, check its entry in your Steam Library. The campaign result tells you how the run ended; the achievement entry tells you whether your account earned that unlock.",
+        "paragraphs": [
+          "If the achievement is still locked after the finale, compare its description with what you did before deciding to replay. A locked entry doesn't tell you that you got the wrong ending."
+        ],
+        "bullets": [
+          "Before finishing the run, read the achievement description and note any condition it explicitly asks you to meet.",
+          "After the finale, check the same entry on your Steam account to see whether it unlocked.",
+          "If the description is hidden, don't infer the requirement from the title alone."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Which save keeps the campaign when I finish the contract as a co-op guest?",
+        "answer": "The host’s save is the record of the shared campaign. If your group wants to pick up that same run after the finale, arrange to rejoin the original host. Starting a separate campaign on your own is not how you get back to the crew’s run."
+      },
+      {
+        "question": "Is there more work after the main contract?",
+        "answer": "Yes. Other clients offer jobs after the main contract. When deciding what to take on next, use the terms shown on each offer. The original contract’s deadline and excavation goal describe the job you just finished, so don’t use them as the terms for a different client’s work."
+      },
+      {
+        "question": "Can I lose the ore I’m carrying on my final co-op shift?",
+        "answer": "Missing the departing lander causes a blackout and costs you the cargo you’re carrying. On the last shift, agree with the crew on when to head back before anyone starts another dig. That gives everyone a chance to board with their haul."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "gameplay",
+      "core",
+      "locations",
+      "controls"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "gameplay",
+    "pageType": "guide",
+    "navLabel": "Gameplay",
+    "title": "No Asteroids Gameplay (2026) – Demo and Full Game Guide",
+    "description": "See how No Asteroids plays: mine on limited air, return to sell ore, buy tools or ship guns, and compare what the demo and full game offer solo or in co-op.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Gameplay: Mining, Upgrades, Demo, and Co-op",
+      "lead": "No Asteroids gameplay centers on a 90-day contract to excavate a 5,000,000 m³ asteroid before it hits Earth. You mine in first person, sell ore aboard your ship, and reinvest the proceeds in better tools or ship guns that fire as you dig. You can play solo or in online co-op with up to eight players. The game listing does not establish what a separate demo includes. The sections below explain the contract loop, mining and purchases, solo and co-op play, and what follows the main job."
+    },
+    "sections": [
+      {
+        "id": "the-90-day-contract-and-the-main-gameplay-loop",
+        "heading": "The 90-Day Contract and the Main Gameplay Loop",
+        "intro": "The main contract gives you 90 in-game days to excavate 5,000,000 m³ of rock before the asteroid reaches Earth. The job starts with a miner who brings his own pickaxe and asks for no upfront payment. His plan is to pay for the work with the ore he digs out.",
+        "paragraphs": [
+          "Excavation and ore sales serve different purposes. The contract measures the job in cubic meters of rock removed, while the ore you bring aboard your ship gives you money to spend. For example, removing 2,500,000 m³ puts you halfway to the excavation target regardless of how much you have earned from selling ore.",
+          "Each trip feeds the next: dig in first person while your air lasts, take the ore back to the ship, and sell it. Put the proceeds toward better mining tools or ship guns that fire while you dig, then return to the asteroid and keep working through the remaining volume."
+        ],
+        "table": {
+          "caption": "No Asteroids Gameplay at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "The 90-Day Contract and the Main Gameplay Loop",
+              "The main contract gives you 90 in-game days to excavate 5,000,000 m³ of rock before the asteroid reaches Earth."
+            ],
+            [
+              "Manage Air, Ore, and the Return to Your Ship",
+              "Leave enough air for the trip back to your ship."
+            ],
+            [
+              "Choose Between Better Tools and Ship Guns",
+              "Ore proceeds can go toward better tools or ship guns."
+            ],
+            [
+              "Play the Contract Solo or With an Online Crew",
+              "No Asteroids supports both single-player mining and online co-op, so you can handle the contract alone or bring a crew into the same excavation."
+            ],
+            [
+              "After the Main Contract, Look for Other Client Jobs",
+              "The developer estimates six to nine hours of play for the main contract in No Asteroids if you tackle it solo."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "manage-air-ore-and-the-return-to-your-ship",
+        "heading": "Manage Air, Ore, and the Return to Your Ship",
+        "intro": "Leave enough air for the trip back to your ship. Before you dig farther from it, consider how long it took to reach your current spot. If you’re still getting a feel for the route, make your first haul a short one. That gives you a better sense of when to turn back on the next trip.",
+        "paragraphs": [
+          "When you’re deciding whether to keep digging, weigh the extra ore against the time it’ll take to get back. If the return already looks tight, head back with what you have. Sell the haul once you’re aboard, then use what you learned about the route to plan your next shift.",
+          "Use the No Asteroids Beginner Guide for the first-shift walkthrough and the No Asteroids Mining Guide for advice on balancing bigger hauls with safer returns."
+        ]
+      },
+      {
+        "id": "choose-between-better-tools-and-ship-guns",
+        "heading": "Choose Between Better Tools and Ship Guns",
+        "intro": "Ore proceeds can go toward better tools or ship guns. The listed information confirms both purchase categories, but it does not identify individual tools, prices, or how each tool changes mining. For equipment-specific choices, see the No Asteroids pickaxe guide.",
+        "paragraphs": [
+          "Ship guns fire while you dig, adding a way to use ship equipment during a mining shift. Specific gun names, costs, and firing behavior are not established here. See the No Asteroids missile swarm guide for details about that weapon."
+        ]
+      },
+      {
+        "id": "play-the-contract-solo-or-with-an-online-crew",
+        "heading": "Play the Contract Solo or With an Online Crew",
+        "intro": "No Asteroids supports both single-player mining and online co-op, so you can handle the contract alone or bring a crew into the same excavation. Solo play keeps every decision with one miner, including when to return to the ship, sell ore, and fund the next purchase. It also gives you full control over the pace of each mining shift.",
+        "paragraphs": [
+          "Online co-op supports up to eight players in total. The crew shares ore proceeds, while the host controls spending permissions and keeps the campaign in the host’s save. These rules make the host’s setup important before the group begins spending shared earnings. The departing lander also creates a clear return deadline during a shift. Missing it causes a blackout and cargo loss. Read the No Asteroids co-op guide for the detailed host-save, spending, and lander rules."
+        ],
+        "bullets": [
+          "Play alone when you want complete control over mining, selling, and upgrades.",
+          "Invite up to seven other players for an online crew of eight.",
+          "Coordinate returns to the lander because missing it causes a blackout and cargo loss."
+        ]
+      },
+      {
+        "id": "after-the-main-contract-look-for-other-client-jobs",
+        "heading": "After the Main Contract, Look for Other Client Jobs",
+        "intro": "The developer estimates six to nine hours of play for the main contract in No Asteroids if you tackle it solo. Use that range to budget your play sessions: it measures time spent playing, not the days on the in-game contract clock. It does not include later client jobs.",
+        "paragraphs": [
+          "Once you complete the main contract, other clients offer additional jobs. If your goal is to finish the original assignment, the solo estimate gives you a stopping point to plan around. If you want to keep playing, look for those follow-up offers rather than treating the end of the main job as the end of the game.",
+          "For what happens when the main contract ends and what you can do afterward, see the No Asteroids endings guide."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What do you do during a typical No Asteroids shift?",
+        "answer": "A shift is built around mining while your air lasts, bringing ore back to the ship, selling it, and using the proceeds toward better tools or ship guns. The contract’s larger objective is to excavate 5,000,000 m³ within 90 in-game days."
+      },
+      {
+        "question": "Can I play the full campaign solo?",
+        "answer": "The game listing includes single-player, and the developer estimates six to nine hours for the solo main contract. Online co-op is also available for crews of up to eight, with its host-save and shared-spending rules covered in the co-op guide."
+      },
+      {
+        "question": "How does shared spending change a co-op run?",
+        "answer": "Ore proceeds are shared among the crew, while the host controls spending permissions. The co-op campaign is saved by the host, so agree on who will host and who can make purchases before investing the group’s earnings."
+      },
+      {
+        "question": "Which parts of the mining and upgrade loop can I try in the demo?",
+        "answer": "The supplied game listing describes mining, selling ore, and buying better tools or ship guns, but it does not establish whether a demo is available or which of those systems it includes. Check the current store listing for the available edition and its details."
+      },
+      {
+        "question": "What is there to do after the main contract?",
+        "answer": "After the main contract, other clients offer jobs. The available details do not identify the jobs or their objectives, so check the game’s current in-game job listings once the contract is complete."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "locations",
+      "endings",
+      "mining",
+      "core"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "locations",
+    "pageType": "guide",
+    "navLabel": "Locations",
+    "title": "No Asteroids Locations (2026) – Mining Routes and Map",
+    "description": "Find key ship and asteroid locations in No Asteroids, scout ore by landmark, and plan mining routes with enough air left to get back to the lander safely.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Locations: Ship Stops, Landmarks, and Mining Routes",
+      "lead": "No Asteroids locations are organized around the lander and the asteroid you excavate, but the available game information does not provide named deposits, a coordinate map, or confirmed landmark positions. For a first outing, use the lander as your return reference and choose a nearby area you can retrace while monitoring your air. Ore is sold aboard the ship, and missing the departing lander causes a blackout and cargo loss. The route framework below helps you compare reachable spots, set a conservative turnaround point, and keep shared notes without treating unconfirmed map details as fixed locations."
+    },
+    "sections": [
+      {
+        "id": "map-overview-ship-stops-the-lander-and-key-asteroid-landmarks",
+        "heading": "Map Overview: Ship Stops, the Lander, and Key Asteroid Landmarks",
+        "intro": "No Asteroids has three practical location references for a mining run. The asteroid is the excavation site, the lander is the route’s return point, and the ship is where you sell ore and purchase equipment. The main contract requires removing 5,000,000 m³ from the asteroid within 90 in-game days, so location planning supports both safe returns and steady progress toward the contract.",
+        "paragraphs": [
+          "Use the lander as your fixed reference whenever you leave the ship. Choose passages and digging areas that you can recognize on the way back, then treat your remaining air as the limit for how far you continue. A distant-looking spot may be useful, but it becomes a poor route if you cannot retrace it before the lander departs. Missing that departure causes a blackout and cargo loss, which makes the return route part of every location decision. The available game information does not identify named asteroid landmarks or provide confirmed coordinates, so record recognizable features from your own runs rather than relying on unconfirmed map labels."
+        ],
+        "table": {
+          "caption": "No Asteroids Locations at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Map Overview: Ship Stops, the Lander, and Key Asteroid Landmarks",
+              "No Asteroids has three practical location references for a mining run."
+            ],
+            [
+              "Scout Ore Spots by Return Distance and Air Remaining",
+              "Use a dig spot near the lander as your baseline."
+            ],
+            [
+              "Plan a Mining Route With a Turnaround Point",
+              "Set your turnaround rule before you start digging: head back when you reach your air reserve or your planned return time, whichever comes first."
+            ],
+            [
+              "Use Crew Notes to Share Route Information",
+              "Keep one shared route log for the crew."
+            ],
+            [
+              "Troubleshoot a Lost Landmark Without Extending the Trip",
+              "Pause when a landmark or passage becomes unfamiliar."
+            ]
+          ]
+        },
+        "bullets": [
+          "Ship locations support selling ore and buying better tools or ship guns that can fire while you dig.",
+          "The lander marks the practical turnaround destination for each mining trip.",
+          "Named deposits, landmark positions, and a coordinate map are not confirmed in the available game information."
+        ]
+      },
+      {
+        "id": "scout-ore-spots-by-return-distance-and-air-remaining",
+        "heading": "Scout Ore Spots by Return Distance and Air Remaining",
+        "intro": "Use a dig spot near the lander as your baseline. On separate outings with similar starting air, test it against a farther spot. Track travel and digging time separately, and check your air when you reach each candidate. That shows how much of your air goes into getting there before you've collected any ore.",
+        "paragraphs": [
+          "For each test, record how long it took to get back, how much air you had at the lander, and how much ore you brought aboard. Compare ore delivered rather than ore dug: a bigger haul doesn't help if you miss the lander and lose it."
+        ],
+        "bullets": [
+          "Keep the nearer spot if the farther one produces a similar haul but leaves you with less air on return.",
+          "Favor the farther spot only if it consistently yields more ore and still leaves you enough air and time to board without rushing."
+        ]
+      },
+      {
+        "id": "plan-a-mining-route-with-a-turnaround-point",
+        "heading": "Plan a Mining Route With a Turnaround Point",
+        "intro": "Set your turnaround rule before you start digging: head back when you reach your air reserve or your planned return time, whichever comes first. Leave enough air to retrace the full route, and set your return time to get you aboard before departure. If you haven't walked the route back yet, turn around early on the first trip so you can see how long it takes.",
+        "paragraphs": [
+          "Set your turnaround rule before you start digging: head back when you reach your air reserve or your planned return time, whichever comes first. Leave enough air to retrace the full route, and set your return time to get you aboard before departure. If you haven't walked the route back yet, turn around early on the first trip so you can see how long it takes."
+        ],
+        "bullets": [
+          "On the way out, look back at each junction so you'll recognize the passage from the return direction.",
+          "Before digging, check that you can name the turns back to the lander in reverse order. If you can't, pick a spot with fewer turns.",
+          "When either return trigger comes up, stop digging and follow the same passages back. Board before departure, even if you still have air left."
+        ]
+      },
+      {
+        "id": "use-crew-notes-to-share-route-information",
+        "heading": "Use Crew Notes to Share Route Information",
+        "intro": "Keep one shared route log for the crew. Give each spot a nickname everyone can recognize, then describe where to stand and which way to face before calling out a turn. For example, “Take the left branch at the fork when facing away from the lander” is clearer than “Go left.” Anyone who took the route can add what they saw; you don’t need a designated scout.",
+        "paragraphs": [
+          "Label notes with the host and the session so returning players know which campaign the directions describe. The No Asteroids co-op guide covers crew size, host saves, and shared spending."
+        ],
+        "bullets": [
+          "Separate branches someone has already walked from openings the crew has only spotted.",
+          "If digging changes a landmark, update the original note with what teammates should look for now.",
+          "Ask someone who didn’t write the note to read back the key turn before the crew relies on it."
+        ]
+      },
+      {
+        "id": "troubleshoot-a-lost-landmark-without-extending-the-trip",
+        "heading": "Troubleshoot a Lost Landmark Without Extending the Trip",
+        "intro": "Pause when a landmark or passage becomes unfamiliar. Turn toward the last point you can identify and retrace the route you already know, keeping the lander as your return reference. Avoid branching into new tunnels to search for a landmark you cannot confirm.",
+        "paragraphs": [
+          "Set a firm return trigger before continuing. If your remaining air or time no longer leaves a comfortable margin to retrace the route and reach the lander, stop searching and head back. Missing the departing lander causes a blackout and cargo loss, so protecting the return takes priority over recovering a misplaced route."
+        ],
+        "bullets": [
+          "Pause at the last recognizable point and face the direction you came from.",
+          "Follow the confirmed path back instead of testing an unfamiliar branch.",
+          "Turn toward the lander as soon as the return margin becomes uncertain.",
+          "On a co-op run, tell the crew when you are retracing so they can avoid splitting toward an unconfirmed landmark."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Where should I look for ore on my first trip from the lander?",
+        "answer": "Start with a nearby area whose route back is easy to recognize. Mine only while leaving enough air for the return, then sell the ore aboard the ship. The available listing confirms this mining-and-sale loop but does not identify a specific first-trip deposit or named ore location."
+      },
+      {
+        "question": "How can I find my way back if I lose sight of the lander?",
+        "answer": "Turn back along the last route you can confidently retrace rather than extending the search for a landmark. The game information warns that missing the departing lander causes a blackout and cargo loss, so set a return margin before leaving the ship."
+      },
+      {
+        "question": "When is a richer deposit worth the longer return trip?",
+        "answer": "The supplied game details do not compare deposit values by location. Use a farther candidate only when your observed air margin still covers the return and boarding before departure. A larger haul has little value if the route risks losing the cargo."
+      },
+      {
+        "question": "How do I mark a useful route for the rest of my crew?",
+        "answer": "Share the sequence of recognizable points, the time or air remaining when you reached them, and the point where you turned back. Keep these as player observations rather than fixed map coordinates. Co-op campaign progress is stored in the host's save."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "mining",
+      "gameplay",
+      "missile-swarm",
+      "endings"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "mining",
+    "pageType": "guide",
+    "navLabel": "Mining",
+    "title": "No Asteroids Mining (2026) – Ore, Air, and Upgrades",
+    "description": "Improve your No Asteroids mining shifts with a repeatable plan for oxygen, cargo, ore sales, and early upgrades. Diagnose low yields before buying new gear.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Mining Guide: Better Hauls and Safer Returns",
+      "lead": "In No Asteroids mining, judge each shift by two results: the rock you remove and the ore you bring back to sell. A good sale gives you money to spend, but it does not tell you how much of the excavation contract you finished. Budget air for the trip back before deciding how long to keep digging. After a disappointing run, note whether travel, digging, or the return cut into your haul before spending on equipment. The steps and comparison table below show what to record and how to choose one change for your next shift."
+    },
+    "sections": [
+      {
+        "id": "mine-for-contract-progress-and-sell-ore-for-spending-money",
+        "heading": "Mine for Contract Progress and Sell Ore for Spending Money",
+        "intro": "The main No Asteroids contract is to excavate 5,000,000 cubic meters of rock in 90 in-game days. On each outing, dig while you have air to work and enough left to get back to the ship. Sell the ore once you're aboard, then put the proceeds toward better tools or ship guns before heading out again.",
+        "paragraphs": [
+          "Use the volume reading to track the contract. For example, if the remaining volume drops from 5,000,000 to 4,500,000 cubic meters, you've removed 500,000 cubic meters and completed 10 percent of the excavation. The sale total answers a different question: how much spending money that delivery earned. You don't need the sale price to calculate how far the excavation moved.",
+          "To compare two shifts, jot down the remaining volume before and after each outing, then record the payout separately when you sell. Compare the drops in volume to see which shift did more for the contract, and compare the payouts to see which earned more for equipment. For help judging whether the remaining volume is manageable in the time left, see the 90-day guide."
+        ],
+        "table": {
+          "caption": "No Asteroids Mining at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Mine for Contract Progress and Sell Ore for Spending Money",
+              "The main No Asteroids contract is to excavate 5,000,000 cubic meters of rock in 90 in-game days."
+            ],
+            [
+              "Turn Back While You Still Have Air for the Return",
+              "Before starting another dig, decide how much air you want to keep for the trip back from your current spot."
+            ],
+            [
+              "Buy Digging Gear Only When Digging Is the Bottleneck",
+              "Spend mining proceeds according to the part of the shift that limits your haul."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "turn-back-while-you-still-have-air-for-the-return",
+        "heading": "Turn Back While You Still Have Air for the Return",
+        "intro": "Before starting another dig, decide how much air you want to keep for the trip back from your current spot. Use your recent return trip as a guide, then leave extra room for delays instead of treating your best run as the standard. This reserve is a planning choice, not a fixed game threshold.",
+        "paragraphs": [
+          "As you work, compare the remaining air with the time you expect to need to reach the lander. If another dig would use part of your return allowance, head back now. Reassess after moving farther from the lander or whenever a return takes longer than expected. A short dig that ends with cargo aboard is a safer choice than continuing until the return becomes uncertain.",
+          "After each outing, note whether travel or digging used more of your available air. Use that observation to adjust your reserve for the next shift. The exact time needed depends on your route and pace, so use your own recent return as the practical reference.",
+          "In online co-op, missing the departing lander causes a blackout and cargo loss. See the co-op guide for the full departure rules."
+        ]
+      },
+      {
+        "id": "buy-digging-gear-only-when-digging-is-the-bottleneck",
+        "heading": "Buy Digging Gear Only When Digging Is the Bottleneck",
+        "intro": "Spend mining proceeds according to the part of the shift that limits your haul. If you repeatedly reach the asteroid with too little time left to dig, your next purchase should address the time lost before excavation. If you spend a long stretch at the rock but remove less material than expected, digging equipment deserves closer attention. This distinction keeps a disappointing sale from pushing you toward the wrong upgrade.",
+        "paragraphs": [
+          "Ship guns fire while you dig, so they can contribute during the excavation phase. Their firing does not establish a larger air supply or guarantee a specific amount of ore. Treat them as a separate spending choice and judge their value by what happens during your own shifts.",
+          "When the bottleneck is unclear, keep the proceeds aboard the ship until you have another comparable run to review. Record how much time reached the rock, how long you spent digging, and what made you turn back. The beginner guide covers the first purchase sequence, while this decision keeps later upgrades tied to your actual mining problem."
+        ],
+        "bullets": [
+          "Too little time at the rock points toward reducing travel or return pressure before buying more digging power.",
+          "Plenty of digging time with low excavation output points toward improving the equipment used at the asteroid.",
+          "Unclear results are a reason to save the proceeds briefly and compare another shift before committing.",
+          "Ship guns fire as you dig, but they do not confirm extra air or a guaranteed excavation gain."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Should I head back when my cargo fills or when my air starts running low?",
+        "answer": "Air sets the latest point you can afford to leave. If your cargo is already full, head back rather than spend more air at the dig site. If it is only partly full but getting back will use most of the air you have left, take the smaller haul."
+      },
+      {
+        "question": "Which upgrade should I buy if air, not tool speed, ends most shifts?",
+        "answer": "Hold your proceeds until you know what is using up the air. On the next outing, try a closer spot with the same tool and see whether you get more time to dig. If the shorter trip helps, you have a way to improve the shift without paying for faster excavation."
+      },
+      {
+        "question": "Why can a profitable haul leave the asteroid's remaining-volume counter almost unchanged?",
+        "answer": "A sale measures the value of the ore you brought aboard, while the contract measures cubic meters removed. A haul can be worth selling without representing much of a 5,000,000 m³ excavation. To judge that shift's contribution to the contract, compare the remaining volume before and after the dig rather than using the payout as a substitute."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "missile-swarm",
+      "locations",
+      "pickaxe",
+      "gameplay"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "missile-swarm",
+    "pageType": "guide",
+    "navLabel": "Missile Swarm",
+    "title": "No Asteroids Missile Swarm (2026) – Cost and Fire Modes",
+    "description": "Compare the No Asteroids Missile Swarm's tunnel mode and spread fire, check solo and co-op prices, and decide whether to buy it for your remaining rock.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Missile Swarm: Price, Fire Modes, and Buying Guide",
+      "lead": "The current No Asteroids missile swarm information does not establish a confirmed item price, unlock requirement, tunnel mode, or spread-fire mode. The official game description confirms that players excavate a 5,000,000 m³ asteroid, sell ore, and buy ship guns that fire while they dig. That gives the weapon a clear place in the mining-and-upgrade loop, while the specific Missile Swarm specifications remain unnamed. The sections below separate confirmed game systems from purchase decisions, co-op considerations, campaign timing, and the details you should check before spending ore."
+    },
+    "sections": [
+      {
+        "id": "what-the-missile-swarm-listing-confirms-about-the-mining-and-gun-upgrade-loop",
+        "heading": "What the Missile Swarm Listing Confirms About the Mining and Gun Upgrade Loop",
+        "intro": "The No Asteroids Steam listing describes ship guns as equipment that fires while you mine, but it does not name the Missile Swarm. The distinction matters: the listing explains where ship guns fit into excavation without telling you what this particular upgrade does.",
+        "paragraphs": [
+          "The contract starts with an asteroid due to hit Earth in 90 days. A miner takes the job with his own pickaxe and no upfront payment, betting that the asteroid will pay for the work. You excavate the 5,000,000-cubic-meter asteroid in first person, starting with the pickaxe rather than a ship gun.",
+          "Ore connects one digging trip to the next. Bring your haul back to the ship and sell it to buy equipment. A ship gun is one way to put those proceeds back into the excavation: it fires while you continue digging, so buying one adds to the mining loop instead of replacing it."
+        ],
+        "table": {
+          "caption": "No Asteroids Missile Swarm at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "What the Missile Swarm Listing Confirms About the Mining and Gun Upgrade Loop",
+              "The No Asteroids Steam listing describes ship guns as equipment that fires while you mine, but it does not name the Missile Swarm."
+            ],
+            [
+              "Tunnel Mode and Spread Fire Need Separate In-Game Confirmation",
+              "Whether the Missile Swarm offers separate tunnel and spread-fire settings is unknown."
+            ],
+            [
+              "Solo and Co-op Purchase Decisions Follow Different Spending Rules",
+              "In solo play, you decide how much of your ore income to put toward a ship gun."
+            ],
+            [
+              "Fund the Upgrade Through Ore Sales and Campaign Progress",
+              "The developer estimates six to nine hours for the solo main contract."
+            ],
+            [
+              "Check the Purchase Interface Before Committing to the Missile Swarm",
+              "Look for the exact Missile Swarm label in the ship-gun purchase menu before spending anything."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "tunnel-mode-and-spread-fire-need-separate-in-game-confirmation",
+        "heading": "Tunnel Mode and Spread Fire Need Separate In-Game Confirmation",
+        "intro": "Whether the Missile Swarm offers separate tunnel and spread-fire settings is unknown. Ship guns can fire while you dig, so if you get to try the Missile Swarm, watch where the rock clears during a short mining pass. Check whether the excavation gets deeper ahead of you, wider at the sides, or both. If the game lets you select another setting, repeat the pass on a similar patch of rock before judging the difference.",
+        "paragraphs": [
+          "To see whether the gun saves digging time, pick a specific goal, such as opening a passage wide enough to walk through. Use the same mining tool on comparable stretches and, if you can run one pass without the gun, time how long each takes. A wider firing pattern only helps with that test if it opens a usable passage sooner."
+        ]
+      },
+      {
+        "id": "solo-and-co-op-purchase-decisions-follow-different-spending-rules",
+        "heading": "Solo and Co-op Purchase Decisions Follow Different Spending Rules",
+        "intro": "In solo play, you decide how much of your ore income to put toward a ship gun. In online co-op, which supports up to eight players, the crew shares the proceeds and the host controls who can spend them. If you’re joining as a guest, ask the host who can make the purchase before committing any of the crew’s funds. Agree on how much to leave for other upgrades before anyone buys.",
+        "paragraphs": [
+          "The co-op campaign is stored in the host’s save. If your group alternates hosts, decide which campaign you want to continue before spending on a ship gun. For example, if another player is hosting a one-off session, wait until you’re back in your regular host’s campaign before making a purchase intended for that run."
+        ]
+      },
+      {
+        "id": "fund-the-upgrade-through-ore-sales-and-campaign-progress",
+        "heading": "Fund the Upgrade Through Ore Sales and Campaign Progress",
+        "intro": "The developer estimates six to nine hours for the solo main contract. For your upgrade budget, focus on how much excavation you still have left when you can afford the purchase. Set aside proceeds from ore sales if you expect your current equipment to keep up while you save. If your current setup is already slowing you down, weigh the cost of waiting against a cheaper upgrade you could use on the next dig.",
+        "paragraphs": [
+          "Other clients offer jobs after the main contract. If you're close to finishing and your current gear is doing the job, consider holding off on the Missile Swarm. Look at what the next client asks you to do, then decide whether a ship gun would help with that work or whether your ore proceeds are better spent on another upgrade."
+        ]
+      },
+      {
+        "id": "check-the-purchase-interface-before-committing-to-the-missile-swarm",
+        "heading": "Check the Purchase Interface Before Committing to the Missile Swarm",
+        "intro": "Look for the exact Missile Swarm label in the ship-gun purchase menu before spending anything. No Asteroids supports mouse and keyboard and has full controller support on Steam, so use whichever input you plan to play with when checking the item details.",
+        "paragraphs": [
+          "If you're checking whether your PC can run the game, the Windows minimums include 64-bit Windows 10, a four-core processor, 8 GB of RAM, a DirectX 11 GPU with 2 GB of video memory, and 1 GB of free storage."
+        ],
+        "bullets": [
+          "If the item appears, compare the displayed price with your available balance and read any unlock requirement shown on the entry.",
+          "If the menu offers a firing preview or test, use it before buying. If it doesn't, don't assume a similarly named gun has the firing behavior you want."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I unlock the Missile Swarm in No Asteroids?",
+        "answer": "The published game information confirms that better tools and ship guns can be purchased with proceeds from ore sales, but it does not name a Missile Swarm unlock condition. Check the live equipment menu after selling ore and look for any listed requirement before treating the weapon as available."
+      },
+      {
+        "question": "When should I use tunnel mode instead of spread fire?",
+        "answer": "No confirmed description establishes what the Missile Swarm’s tunnel or spread fire modes do. If both modes appear in your game, compare them during a short mining shift by observing the affected rock area, firing pattern, and excavation time before committing the rest of your ore proceeds."
+      },
+      {
+        "question": "Does the Missile Swarm cost more in a co-op session?",
+        "answer": "The confirmed co-op rules explain that the crew shares ore proceeds and that the host controls spending permissions. They do not provide a separate Missile Swarm price for co-op. Before buying, have the host check the purchase screen and agree with the crew on how shared funds will be used."
+      },
+      {
+        "question": "Is the Missile Swarm worth buying when I have only a few days left?",
+        "answer": "Judge the purchase against the remaining excavation work and the time available in the contract. The main job has a 90-day in-game limit, while the developer estimates six to nine hours for the solo contract. A weapon-specific value judgment requires the live price and its actual excavation effect."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "pickaxe",
+      "mining",
+      "plasma-cutter",
+      "locations"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "pickaxe",
+    "pageType": "guide",
+    "navLabel": "Pickaxe",
+    "title": "No Asteroids Pickaxe (2026) – Mining and Upgrade Guide",
+    "description": "Learn to mine with the No Asteroids pickaxe, practice swing timing, and work out whether to upgrade your tool or save cash after selling your first haul.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Pickaxe Guide: Mining Technique and First Upgrades",
+      "lead": "The No Asteroids pickaxe is the miner’s hand tool for digging, and the Steam description introduces it as equipment he brings to the job. That description doesn’t give a separate unlock step or a swing-timing rule. Use the mining input shown in your game, then try it on a single spot before changing your aim or pressing it again. If digging feels slow, compare time spent at the rock with time spent getting there before spending your ore proceeds. The steps and comparison table below show what to check at the rock and what to look for in a replacement tool."
+    },
+    "sections": [
+      {
+        "id": "the-miner-brings-his-own-pickaxe",
+        "heading": "The Miner Brings His Own Pickaxe",
+        "intro": "Look for the pickaxe in your starting setup before assuming you need to buy one. In the No Asteroids story, the miner shows up to bid on the asteroid job with a pickaxe he already owns. His pitch is that the ore can cover the cost of the work. You do the digging from his first-person perspective, whether you take on the job alone or with a crew.",
+        "paragraphs": [
+          "The story establishes who owns the pickaxe, but it doesn’t say whether it occupies an inventory slot, needs to be equipped manually, or has a separate unlock step. If the tool is already in hand, you don’t need to look for a shop to get started. If it isn’t, follow any equipment prompt the game shows before assuming the pickaxe is locked."
+        ],
+        "table": {
+          "caption": "No Asteroids Pickaxe at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "The Miner Brings His Own Pickaxe",
+              "Look for the pickaxe in your starting setup before assuming you need to buy one."
+            ],
+            [
+              "Test One Mining Input Before Changing Your Swing",
+              "No Asteroids supports mouse and keyboard as well as a controller."
+            ],
+            [
+              "Check What a Replacement Tool Changes Before Buying",
+              "If you want to get more out of each swing, look for a hand tool whose in-game description says it improves the part of digging that feels slow."
+            ],
+            [
+              "Separate Time at the Rock From Time Spent Traveling",
+              "Run the same pickaxe check twice on comparable patches of rock."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "test-one-mining-input-before-changing-your-swing",
+        "heading": "Test One Mining Input Before Changing Your Swing",
+        "intro": "No Asteroids supports mouse and keyboard as well as a controller. Pick one for this practice check and stick with it until you've seen how the pickaxe responds. The goal is to answer two separate questions: Did the game respond to the input, and did the rock at that spot visibly change?",
+        "paragraphs": [
+          "No Asteroids supports mouse and keyboard as well as a controller. Pick one for this practice check and stick with it until you've seen how the pickaxe responds. The goal is to answer two separate questions: Did the game respond to the input, and did the rock at that spot visibly change?"
+        ],
+        "bullets": [
+          "Use the mining control shown in your game, if there is a prompt for your device. If you're unsure which control to use, check any available control settings before trying another button.",
+          "Pick a spot you can recognize, such as a visible edge in the rock. Keep that spot in view, use the mining control once, and watch both the tool and the surface before moving your aim.",
+          "If the tool moves but the surface looks the same, count that as a response to the input, not as visible digging progress. Try a different spot with the same control so you're only changing one thing.",
+          "If neither the tool nor the rock visibly changes, recheck the control and repeat at the same spot before switching devices. If the rock does change, try the same action at a fresh spot to see whether you can repeat the result."
+        ]
+      },
+      {
+        "id": "check-what-a-replacement-tool-changes-before-buying",
+        "heading": "Check What a Replacement Tool Changes Before Buying",
+        "intro": "If you want to get more out of each swing, look for a hand tool whose in-game description says it improves the part of digging that feels slow. A ship gun does a different job: it fires while you dig rather than changing how your pickaxe swings.",
+        "paragraphs": [
+          "Before spending your ore proceeds, check the price and stated effect of each option you can see in-game. Ask what you expect to notice on your next dig. If the description doesn't tell you whether the purchase changes the work you're trying to improve, keep your proceeds rather than guessing from the item's name or price."
+        ],
+        "bullets": [
+          "Choose a better hand tool if its listed effect addresses the problem you have at the rock, and check what it costs before committing.",
+          "Choose a ship gun if you want the ship to contribute while you keep digging, not if your goal is to change what the hand tool itself does.",
+          "Keep your proceeds if the option you want costs more than you have or none of the available descriptions gives you a clear reason to buy."
+        ]
+      },
+      {
+        "id": "separate-time-at-the-rock-from-time-spent-traveling",
+        "heading": "Separate Time at the Rock From Time Spent Traveling",
+        "intro": "Run the same pickaxe check twice on comparable patches of rock. Keep the tool unchanged and record travel time and active digging time separately. Judge the pickaxe by what changes at the rock over the same amount of digging time, not by the total length of each run.",
+        "paragraphs": [
+          "Run the same pickaxe check twice on comparable patches of rock. Keep the tool unchanged and record travel time and active digging time separately. Judge the pickaxe by what changes at the rock over the same amount of digging time, not by the total length of each run."
+        ],
+        "bullets": [
+          "Time the trip to the rock separately. Start the digging timer when you begin using the pickaxe, and pause it whenever you stop to move or take a break.",
+          "Take a screenshot before and after each digging interval. Compare how much rock you cleared using the same amount of active digging time.",
+          "If both runs clear about the same amount of rock but one takes longer overall because of travel, the longer run does not point to a slower pickaxe.",
+          "If you repeatedly clear very little even with a short trip, look at your digging technique or tool before blaming travel.",
+          "In co-op, leave a run out of the returned-haul comparison if you missed the lander and lost your cargo. You can still use what you recorded at the rock."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I mine my first ore with the pickaxe?",
+        "answer": "Start by checking which mining input your game shows for the device you’re using. Steam lists mouse-and-keyboard and controller support, so don’t assume a button shown for one applies to the other. Try the action on one spot and watch what happens there before moving on."
+      },
+      {
+        "question": "Is a pickaxe upgrade worth buying with my first ore sale?",
+        "answer": "Treat the first sale as a budget, not a reason to buy immediately. Better tools and ship guns are both ways to spend ore proceeds, but they serve different purposes. If a tool’s description doesn’t show how it would help with the work you’re doing by hand, keep the money for now."
+      },
+      {
+        "question": "How can I tell if my route, rather than the pickaxe, is slowing me down?",
+        "answer": "Put more weight on what you accomplish during the time you’re actually digging than on the value of one haul. In co-op, missing the departing lander costs you your cargo, so an empty return after a missed departure tells you nothing about how well the tool performed."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "plasma-cutter",
+      "missile-swarm",
+      "beginner-guide",
+      "mining"
+    ],
+    "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "plasma-cutter",
+    "pageType": "guide",
+    "navLabel": "Plasma Cutter",
+    "title": "No Asteroids Plasma Cutter (2026) – Unlock and Use Guide",
+    "description": "Check how to get the No Asteroids plasma cutter, compare it with your current tool, and test whether it saves time on the mining routes you already know.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Plasma Cutter: Unlock, Use, and Upgrade Decisions",
+      "lead": "The Steam listing does not name the No Asteroids plasma cutter, so its availability, unlock requirements, price, and controls are unknown. Check the equipment entries visible in your current save before setting aside ore proceeds for it. If you find an exact match, read the entry for any stated requirement and check the prompts before trying it. If you can equip it, compare it with your current tool on a short route you already know. The checklist and comparison table below show what to look for, what to measure, and when to hold off on spending."
+    },
+    "sections": [
+      {
+        "id": "check-whether-the-plasma-cutter-is-available-in-your-save",
+        "heading": "Check Whether the Plasma Cutter Is Available in Your Save",
+        "intro": "Look for an equipment entry named Plasma Cutter, not just a reference to upgrades. In No Asteroids, you mine the asteroid in first person and can sell ore to buy ship guns that fire while you dig. That upgrade path doesn't tell you whether the cutter is a ship gun or belongs to another equipment category.",
+        "paragraphs": [
+          "A visible but locked entry tells you the item is listed in your save but isn't available to you yet. If the entry gives a reason for the lock, use that requirement to decide what to check next. If there's no matching entry, you can't tell from its absence whether there's anything to unlock."
+        ],
+        "table": {
+          "caption": "No Asteroids Plasma Cutter at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Check Whether the Plasma Cutter Is Available in Your Save",
+              "Look for an equipment entry named Plasma Cutter, not just a reference to upgrades."
+            ],
+            [
+              "Use On-Screen Prompts for the First Trial",
+              "If you find and equip the plasma cutter, stick with the controls you already use."
+            ],
+            [
+              "Compare Digging Time, Rock Removed, and Ore Returned",
+              "If you can equip the plasma cutter, run one trip with it and one with your current tool."
+            ],
+            [
+              "Spend Only When the Cutter Solves a Problem on Your Route",
+              "Before spending, compare the displayed price with the work still left in your run and the result you want from the upgrade."
+            ]
+          ]
+        },
+        "bullets": [
+          "Match the full item name before treating a similar entry as the cutter.",
+          "Use the equipment category shown on the entry rather than guessing from the name.",
+          "Read any lock message for the specific requirement you still need to meet.",
+          "If a price appears, note both the amount and the currency shown."
+        ]
+      },
+      {
+        "id": "use-on-screen-prompts-for-the-first-trial",
+        "heading": "Use On-Screen Prompts for the First Trial",
+        "intro": "If you find and equip the plasma cutter, stick with the controls you already use. No Asteroids supports both mouse and keyboard and controller, so there’s no need to switch input methods for the first trial. If the game shows an action prompt for the equipped cutter, try that action once on a nearby patch of rock before changing any settings or taking it farther out.",
+        "paragraphs": [
+          "Watch the patch and the screen after the action. If the rock visibly changes, note what changed. If you only see an animation, that alone doesn’t tell you whether any rock was removed. If there’s no prompt for the cutter, don’t assume it uses the same input as your current tool. For help with general input or bindings, see the No Asteroids controls guide."
+        ]
+      },
+      {
+        "id": "compare-digging-time-rock-removed-and-ore-returned",
+        "heading": "Compare Digging Time, Rock Removed, and Ore Returned",
+        "intro": "If you can equip the plasma cutter, run one trip with it and one with your current tool. Pick two comparable, untouched patches along the same familiar route. Avoid testing the second tool on rock the first one already opened up. Start both trips with similar air and use the same turnaround rule, such as heading back when you reach the same air reserve.",
+        "paragraphs": [
+          "Put the current tool and the cutter in separate columns in your notes. Use the same start and stop points for both trips, and skip any measurement you can't read or time reliably rather than estimating it.",
+          "A faster cut doesn't necessarily mean a shorter trip. If you head back at the same air threshold and travel takes just as long, the cutter might remove more rock in the same trip rather than save time. Check the ore and sale figures separately before treating extra excavation as a better haul."
+        ],
+        "bullets": [
+          "Time the outbound and return travel separately from the time you spend actively digging.",
+          "Record total trip time from departure to return so you can see whether quicker digging changes the whole trip.",
+          "Record rock removed only if you have an exact reading you can compare across both patches.",
+          "Record how much ore you bring back before selling it aboard the ship, then note the proceeds from that haul separately."
+        ]
+      },
+      {
+        "id": "spend-only-when-the-cutter-solves-a-problem-on-your-route",
+        "heading": "Spend Only When the Cutter Solves a Problem on Your Route",
+        "intro": "Before spending, compare the displayed price with the work still left in your run and the result you want from the upgrade. If you can test the cutter before buying, use comparable mining patches and decide in advance whether you care most about digging time, rock removed, or ore returned. Buy only if the result improves that measure enough to justify the cost. A quicker cut may not shorten the whole trip if travel and the return to the ship take just as long.",
+        "paragraphs": [
+          "If the game does not offer a trial, treat any description on the equipment entry as a claim about the item, then check its actual effect after purchase. Keep the price and your reason for buying in mind so you can judge the result against the remaining work instead of relying on the name alone.",
+          "For online co-op, agree on the purchase before spending shared ore proceeds. The crew shares those proceeds, while the host controls spending permissions, so confirm that the host approves the purchase and decide together what existing expense or upgrade it should replace. The campaign is stored in the host’s save. See the No Asteroids co-op guide for the full shared-wallet and permissions details."
+        ],
+        "bullets": [
+          "Check the listed price and how much work remains in the run.",
+          "Name the result you want the cutter to improve, then compare it with a similar trial if one is available.",
+          "If you cannot test it first, separate what the equipment entry says from what you can confirm after buying.",
+          "In co-op, agree with the crew and host on the purchase and its place in the shared budget."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How do I test the cutter against my current tool without changing routes?",
+        "answer": "Use two similar patches off the same passage rather than returning to a face you already cleared. Give each tool the same amount of digging time while leaving enough air to get back. If one test hits a much richer ore patch, repeat the comparison before crediting the tool for the better sale."
+      },
+      {
+        "question": "Should our crew buy the cutter or keep saving for another upgrade?",
+        "answer": "Keep saving if nobody can say what the cutter would improve. Ore proceeds are shared, and the host decides who can spend them. Before committing crew funds, name the alternative purchase and agree on the result that would make the cutter the better choice, such as less time at the rock on your usual run."
+      },
+      {
+        "question": "Does full controller support tell me which button operates the cutter?",
+        "answer": "Steam lists full controller support for No Asteroids, but that label does not identify an item-specific button. If you can equip the cutter, use the prompt shown for your current input method. If nothing happens, check whether the controller still responds to an action you already know before changing your bindings."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "beginner-guide",
+      "pickaxe",
+      "co-op",
+      "missile-swarm"
+    ],
+    "lastReviewed": "2026-11-27"
+  }
+]

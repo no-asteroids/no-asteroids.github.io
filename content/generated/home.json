@@ -1,0 +1,264 @@
+{
+  "enabled": true,
+  "slug": "",
+  "pageType": "home",
+  "title": "No Asteroids (2026) – Steam Game Facts and Wiki Guide",
+  "description": "Find the official No Asteroids Steam page, check release and platform details, and pick the right guide for your first mining shift, co-op crew, or campaign.",
+  "navVisible": true,
+  "hero": {
+    "eyebrow": "No Asteroids Wiki & Guide",
+    "heading": "No Asteroids: Steam Game Facts and Player Guide Hub",
+    "lead": "The official No Asteroids Steam page lists November 24, 2026, as the release date for Unruled Games’ first-person mining simulation. You can take on the contract alone or play online with up to eight players. The contract gives you 90 in-game days to excavate a 5,000,000-cubic-meter asteroid. If you plan to play on Windows, start by comparing your PC with Steam’s minimum requirements. The sections below put those requirements in a checklist and help you decide whether to start with the first shift, plan the full campaign, or set up a co-op crew.",
+    "supportingText": "",
+    "primaryLink": {
+      "label": "Open Beginner Guide",
+      "slug": "beginner-guide"
+    },
+    "secondaryLink": {
+      "label": "Open official game page",
+      "url": "https://store.steampowered.com/app/5527800/"
+    }
+  },
+  "sections": [
+    {
+      "id": "official-steam-page-release-date-and-developer",
+      "heading": "Official Steam Page, Release Date, and Developer",
+      "intro": "The official No Asteroids Steam page is the primary entry point for the game and lists November 24, 2026, as its release date. Visit https://store.steampowered.com/app/5527800/ for the store listing, platform details, purchase information, and the latest published requirements.",
+      "paragraphs": [
+        "No Asteroids is presented as a first-person mining simulation from Unruled Games. The same studio is credited as both developer and publisher. This identity helps separate the game from similarly named asteroid or space titles when you search for its store page or plan to follow future updates.",
+        "The store listing describes the game around a large asteroid-mining contract, while the practical hardware checks and multiplayer details are covered in the sections below. Start with the official page when you need the current release information, then use the Windows requirements section to compare your computer before making plans to play."
+      ],
+      "table": {
+        "caption": "No Asteroids at a Glance",
+        "columns": [
+          "Topic",
+          "What you'll find"
+        ],
+        "rows": [
+          [
+            "Official Steam Page, Release Date, and Developer",
+            "The official No Asteroids Steam page is the primary entry point for the game and lists November 24, 2026, as its release date."
+          ],
+          [
+            "Windows Minimum Requirements at a Glance",
+            "Start in Windows Settings under System > About."
+          ],
+          [
+            "The 90-Day Contract: Mine the Asteroid and Reinvest the Proceeds",
+            "The government puts the mining job out to tender after an asteroid is identified as a threat to Earth."
+          ],
+          [
+            "Solo Campaign: How Long to Set Aside",
+            "Set aside about six to nine hours for the solo main contract, according to the developer’s estimate."
+          ],
+          [
+            "Online Co-op: What to Agree On Before You Host",
+            "No Asteroids supports online co-op for up to eight players, so a full crew can fit within one session."
+          ]
+        ]
+      },
+      "bullets": [
+        "Game: No Asteroids",
+        "Developer: Unruled Games",
+        "Publisher: Unruled Games",
+        "Release date listed on Steam: November 24, 2026",
+        "Official store page: https://store.steampowered.com/app/5527800/"
+      ]
+    },
+    {
+      "id": "windows-minimum-requirements-at-a-glance",
+      "heading": "Windows Minimum Requirements at a Glance",
+      "intro": "Start in Windows Settings under System > About. System type tells you whether Windows is 64-bit, and the same page shows your processor model and installed RAM. Steam lists the Intel Core i5-7400 and AMD Ryzen 3 1200 as alternative four-core minimums. Compare your processor with either example; you don’t need both.",
+      "paragraphs": [
+        "For graphics, check both DirectX 11 support and video memory on the GPU you’ll use. The DirectX version installed in Windows doesn’t tell you how much VRAM your GPU has. For storage, open This PC in File Explorer and check the free space on the drive where you plan to install the game. That’s a separate check from installed RAM.",
+        "These are Steam’s Windows minimums for No Asteroids, not a frame-rate estimate or a Steam Deck compatibility rating."
+      ],
+      "bullets": [
+        "Operating system: Use 64-bit Windows 10.",
+        "Processor: Compare your CPU with the four-core Intel Core i5-7400 or AMD Ryzen 3 1200.",
+        "System memory: Check for 8 GB of RAM.",
+        "Graphics: Check for a DirectX 11-capable GPU with 2 GB of VRAM.",
+        "Storage: Leave at least 1 GB of free space on the installation drive."
+      ]
+    },
+    {
+      "id": "the-90-day-contract-mine-the-asteroid-and-reinvest-the-proceeds",
+      "heading": "The 90-Day Contract: Mine the Asteroid and Reinvest the Proceeds",
+      "intro": "The government puts the mining job out to tender after an asteroid is identified as a threat to Earth. One miner offers to do the work with his own pickaxe and asks for no upfront payment, proposing that the asteroid’s ore will fund the operation. The contract sets a clear target: excavate 5,000,000 cubic meters before the 90-day in-game deadline.",
+      "paragraphs": [
+        "That arrangement makes each mining shift part of the funding plan. Work on the asteroid while your air lasts, then sell the ore aboard the ship. Proceeds can go toward better tools or ship guns that fire as you dig, giving you ways to reinvest in the same job. The listing does not specify how much air a shift provides or the prices of tools and guns, so check their in-game costs before spending."
+      ],
+      "bullets": [
+        "A shift follows a simple sequence: mine while air lasts, return to the ship, sell ore, then decide whether to buy an upgrade.",
+        "For detailed first-shift instructions, see the No Asteroids beginner guide. For planning across the full deadline, see the No Asteroids walkthrough."
+      ]
+    },
+    {
+      "id": "solo-campaign-how-long-to-set-aside",
+      "heading": "Solo Campaign: How Long to Set Aside",
+      "intro": "Set aside about six to nine hours for the solo main contract, according to the developer’s estimate. That is an estimate of real-world playtime for completing the main job, while the 90-day deadline refers to time within the game. They measure different things, so the in-game clock does not mean the campaign lasts 90 hours. The estimate covers the main contract and should not be treated as a total for every activity available afterward. Once the contract is complete, other clients offer jobs. Players planning how to divide the main contract across shifts can use the campaign walkthrough for broader planning.",
+      "paragraphs": [
+        "Set aside about six to nine hours for the solo main contract, according to the developer’s estimate. That is an estimate of real-world playtime for completing the main job, while the 90-day deadline refers to time within the game. They measure different things, so the in-game clock does not mean the campaign lasts 90 hours. The estimate covers the main contract and should not be treated as a total for every activity available afterward. Once the contract is complete, other clients offer jobs. Players planning how to divide the main contract across shifts can use the campaign walkthrough for broader planning."
+      ]
+    },
+    {
+      "id": "online-co-op-what-to-agree-on-before-you-host",
+      "heading": "Online Co-op: What to Agree On Before You Host",
+      "intro": "No Asteroids supports online co-op for up to eight players, so a full crew can fit within one session. Before launching, agree on who will host and how the group will handle shared earnings. The campaign is stored in the host’s save, while the host controls spending permissions. That makes the host the practical owner of the campaign’s long-term progression, even when the crew divides the mining work across several players.",
+      "paragraphs": [
+        "The crew also needs a clear return plan for every mining trip. Players should be ready to catch the departing lander when the shift ends. Missing it causes a blackout and cargo loss, so the group should avoid treating the final return as optional when carrying a valuable haul.",
+        "Use the dedicated No Asteroids co-op guide for the fuller explanation of host saves, shared spending, and lander rules. For a first session, settle the following points before anyone starts mining."
+      ],
+      "bullets": [
+        "Choose a host whose save will remain available for future sessions.",
+        "Agree on who can spend the shared ore proceeds and which upgrades take priority.",
+        "Set a return signal or time so every player reaches the departing lander.",
+        "Confirm that everyone understands the cargo-loss consequence of missing the lander."
+      ]
+    },
+    {
+      "id": "guide-directory-guides",
+      "eyebrow": "Guides & Wiki",
+      "heading": "No Asteroids Guides",
+      "intro": "Every No Asteroids Guides page, plus the full index for this topic.",
+      "links": [
+        {
+          "label": "No Asteroids Beginner Guide",
+          "slug": "beginner-guide",
+          "description": "Finish your first No Asteroids shift: sign the contract, mine within your air limit, return with ore, sell your haul, and decide what to buy before day two."
+        },
+        {
+          "label": "No Asteroids Co-op",
+          "slug": "co-op",
+          "description": "Set up No Asteroids co-op, check crew size and platform support, and learn who keeps the save, how shared spending works. Updated with full tables and tips."
+        },
+        {
+          "label": "No Asteroids Walkthrough",
+          "slug": "walkthrough",
+          "description": "Plan the full No Asteroids campaign around days left and rock remaining. Compare mining tools with ship guns, adjust your pace, and prepare for the finale."
+        },
+        {
+          "label": "No Asteroids Steam Deck",
+          "slug": "steam-deck",
+          "description": "Check the No Asteroids Steam Deck rating, then use a short play test to judge controller inputs, text size, frame pacing, and co-op before a full session."
+        },
+        {
+          "label": "No Asteroids 90 Days",
+          "slug": "90-day",
+          "description": "Learn what spends a day in No Asteroids, how to read the rock counter, and when to change your mining, upgrade, or co-op plan to stay on track for day 90."
+        },
+        {
+          "label": "No Asteroids Controls",
+          "slug": "controls",
+          "description": "Look up No Asteroids controls for PC, Mac, and gamepads. Check surface mining, ore terminal inputs, and settings for stick sensitivity, inversion, and rumble."
+        },
+        {
+          "label": "No Asteroids Core",
+          "slug": "core",
+          "description": "Plan a route toward the No Asteroids core, read the remaining-volume counter, and decide when to cut a new path or switch from hand tools to ship guns."
+        },
+        {
+          "label": "No Asteroids Endings",
+          "slug": "endings",
+          "description": "Compare No Asteroids day 90 outcomes by remaining rock, check special endings, and see what carries into New Game+ or unlocks in post-contract client jobs."
+        },
+        {
+          "label": "No Asteroids Gameplay",
+          "slug": "gameplay",
+          "description": "See how No Asteroids plays: mine on limited air, return to sell ore, buy tools or ship guns, and compare what the demo and full game offer solo or in co-op."
+        },
+        {
+          "label": "No Asteroids Locations",
+          "slug": "locations",
+          "description": "Find key ship and asteroid locations in No Asteroids, scout ore by landmark, and plan mining routes with enough air left to get back to the lander safely."
+        },
+        {
+          "label": "No Asteroids Mining",
+          "slug": "mining",
+          "description": "Improve your No Asteroids mining shifts with a repeatable plan for oxygen, cargo, ore sales, and early upgrades. Diagnose low yields before buying new gear."
+        },
+        {
+          "label": "No Asteroids Missile Swarm",
+          "slug": "missile-swarm",
+          "description": "Compare the No Asteroids Missile Swarm's tunnel mode and spread fire, check solo and co-op prices, and decide whether to buy it for your remaining rock."
+        },
+        {
+          "label": "No Asteroids Pickaxe",
+          "slug": "pickaxe",
+          "description": "Learn to mine with the No Asteroids pickaxe, practice swing timing, and work out whether to upgrade your tool or save cash after selling your first haul."
+        },
+        {
+          "label": "No Asteroids Plasma Cutter",
+          "slug": "plasma-cutter",
+          "description": "Check how to get the No Asteroids plasma cutter, compare it with your current tool, and test whether it saves time on the mining routes you already know."
+        },
+        {
+          "label": "All No Asteroids Guides",
+          "slug": "guides",
+          "description": "Index of every No Asteroids Guides page."
+        }
+      ]
+    },
+    {
+      "id": "guide-directory-database",
+      "eyebrow": "Guides & Wiki",
+      "heading": "No Asteroids Database",
+      "intro": "Dedicated No Asteroids Database pages for No Asteroids players.",
+      "links": [
+        {
+          "label": "No Asteroids Achievements",
+          "slug": "achievements",
+          "description": "Track No Asteroids Steam achievements in one checklist, reveal spoilers when you want them, and check tricky unlocks, mode rules, or missing Steam credit."
+        }
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "question": "Can I play No Asteroids with a controller?",
+      "answer": "Yes. Steam lists full controller support, and the Windows requirements name a controller as an alternative to a mouse and keyboard. That answers the input question for PC, but it does not tell you how the game performs on Steam Deck or whether the interface is comfortable to read on its screen."
+    },
+    {
+      "question": "Where do I sell the ore I bring back?",
+      "answer": "Sell your haul aboard the ship. The sale turns what you brought back into money you can spend on better mining tools or ship guns. If you are still on your first shift, get the ore back and sell it before deciding which kind of upgrade to buy."
+    },
+    {
+      "question": "Can I keep playing after the main contract ends?",
+      "answer": "Yes. Other clients offer jobs after the main contract, so finishing the asteroid assignment does not mean you are out of work. If you are deciding when to stop, treat the end of the main contract as the end of that assignment rather than the end of all available jobs."
+    }
+  ],
+  "screenshots": [],
+  "sources": [
+    {
+      "url": "https://store.steampowered.com/app/5527800/",
+      "title": "No Asteroids",
+      "sourceType": "official"
+    },
+    {
+      "url": "https://noasteroidswiki.com/",
+      "title": "No Asteroids FAQ — Price, Save Location, Steam Deck & ...",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://noasteroids.th.gl/",
+      "title": "No Asteroids Endings: How to Get Every Ending",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://no-asteroidscodes.wiki/",
+      "title": "Gameplay, Mining Progression, Co-op and Is It Worth Playing?",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://ggguides.com/Guide/",
+      "title": "No Asteroids: Beginner Tips, Ship Upgrades and Gun Tests ...",
+      "sourceType": "guide"
+    },
+    {
+      "url": "https://www.whisperofthehouse.com/no-asteroids/",
+      "title": "No Asteroids Walkthrough & Guide: How to Win in 90 Days",
+      "sourceType": "guide"
+    }
+  ],
+  "lastReviewed": "2026-11-27"
+}

@@ -1,0 +1,71 @@
+{
+  "readyForLaunch": true,
+  "siteName": "No Asteroids Guide",
+  "shortName": "No Asteroids",
+  "description": "Find the official No Asteroids Steam page, check release and platform details, and pick the right guide for your first mining shift, co-op crew, or campaign.",
+  "language": "en",
+  "locale": "en_US",
+  "authorName": "Editorial Team",
+  "theme": {
+    "preset": "obsidian-red",
+    "overrides": {
+      "background": "220 16% 96%",
+      "foreground": "0 0% 7%",
+      "card": "220 6% 100%",
+      "card-foreground": "0 0% 7%",
+      "primary": "207 55% 41%",
+      "primary-foreground": "0 0% 100%",
+      "secondary": "220 16% 89%",
+      "muted": "220 16% 91%",
+      "muted-foreground": "0 0% 7%",
+      "border": "220 16% 80%",
+      "radius": ".35rem",
+      "card-shadow": "0 8px 18px rgba(15, 23, 42, .06)",
+      "hero-gradient": "linear-gradient(180deg, hsl(207 55% 41% / .08), transparent 70%)",
+      "background-pattern": "none",
+      "font-sans": "\"Source Sans 3\", ui-sans-serif, system-ui, sans-serif",
+      "font-heading": "\"Source Sans 3\", ui-sans-serif, system-ui, sans-serif",
+      "heading-weight": "700",
+      "heading-letter-spacing": "-0.02em"
+    },
+    "skin": "resource",
+    "headerStyle": "solid",
+    "componentStyle": "sharp",
+    "accentColorId": "default",
+    "colorMode": "custom",
+    "background": "#F4F5F7",
+    "accent": "#2F6FA3",
+    "fontId": "source-sans"
+  },
+  "hosting": {
+    "siteUrl": "https://no-asteroids.github.io",
+    "basePath": "",
+    "customDomain": null
+  },
+  "allowedExternalDomains": [
+    "store.steampowered.com"
+  ],
+  "assets": {
+    "logo": "/images/no-asteroids-logo.jpg",
+    "cover": "/images/no-asteroids-cover.jpg",
+    "openGraph": "/images/no-asteroids-og.svg",
+    "favicon": "/images/no-asteroids-logo.jpg"
+  },
+  "game": {
+    "name": "No Asteroids",
+    "platform": "Steam",
+    "developer": "Unruled Games",
+    "genre": "",
+    "officialUrl": "https://store.steampowered.com/app/5527800/"
+  },
+  "seo": {
+    "titleTemplate": "%s | No Asteroids Guide"
+  },
+  "navigation": [
+    "beginner-guide",
+    "co-op",
+    "walkthrough",
+    "guides",
+    "achievements"
+  ]
+}
