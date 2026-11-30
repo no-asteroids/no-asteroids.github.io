@@ -11,7 +11,7 @@
     "hero": {
       "eyebrow": "Index",
       "heading": "No Asteroids Guides",
-      "lead": "All 14 No Asteroids guides pages, grouped in one list. Each link opens a dedicated page."
+      "lead": "All 19 No Asteroids guides pages, grouped in one list. Each link opens a dedicated page."
     },
     "sections": [
       {
@@ -88,6 +88,31 @@
             "label": "No Asteroids Plasma Cutter",
             "slug": "plasma-cutter",
             "description": "Check how to get the No Asteroids plasma cutter, compare it with your current tool, and test whether it saves time on the mining routes you already know."
+          },
+          {
+            "label": "No Asteroids Strategy",
+            "slug": "strategy",
+            "description": "No Asteroids Strategy explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated with full tables and tips."
+          },
+          {
+            "label": "No Asteroids Ps5",
+            "slug": "ps5",
+            "description": "Ps5 in No Asteroids on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Includes updated tables and progression tips."
+          },
+          {
+            "label": "No Asteroids Key",
+            "slug": "key",
+            "description": "Get more out of key in No Asteroids on PC and Steam: the mechanics that matter, a simple strategy to follow and the traps to avoid. Updated for Steam players."
+          },
+          {
+            "label": "No Asteroids Lance Or Slicer",
+            "slug": "lance-slicer",
+            "description": "No Asteroids Lance Or Slicer explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated for Steam players."
+          },
+          {
+            "label": "No Asteroids Second Wind",
+            "slug": "second-wind",
+            "description": "Second wind in No Asteroids on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Updated with full tables and tips."
           }
         ]
       }
@@ -95,6 +120,6 @@
     "faq": [],
     "screenshots": [],
     "relatedSlugs": [],
-    "lastReviewed": "2026-11-27"
+    "lastReviewed": "2026-11-30"
   }
 ]

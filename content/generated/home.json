@@ -117,6 +117,39 @@
       ]
     },
     {
+      "id": "latest-updates",
+      "eyebrow": "Latest Updates",
+      "heading": "New No Asteroids Pages",
+      "intro": "Added on 2026-11-30: new No Asteroids guides and references on this site.",
+      "links": [
+        {
+          "label": "No Asteroids Strategy",
+          "slug": "strategy",
+          "description": "No Asteroids Strategy explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated with full tables and tips."
+        },
+        {
+          "label": "No Asteroids Ps5",
+          "slug": "ps5",
+          "description": "Ps5 in No Asteroids on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Includes updated tables and progression tips."
+        },
+        {
+          "label": "No Asteroids Key",
+          "slug": "key",
+          "description": "Get more out of key in No Asteroids on PC and Steam: the mechanics that matter, a simple strategy to follow and the traps to avoid. Updated for Steam players."
+        },
+        {
+          "label": "No Asteroids Lance Or Slicer",
+          "slug": "lance-slicer",
+          "description": "No Asteroids Lance Or Slicer explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated for Steam players."
+        },
+        {
+          "label": "No Asteroids Second Wind",
+          "slug": "second-wind",
+          "description": "Second wind in No Asteroids on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Updated with full tables and tips."
+        }
+      ]
+    },
+    {
       "id": "guide-directory-guides",
       "eyebrow": "Guides & Wiki",
       "heading": "No Asteroids Guides",
@@ -193,6 +226,31 @@
           "description": "Check how to get the No Asteroids plasma cutter, compare it with your current tool, and test whether it saves time on the mining routes you already know."
         },
         {
+          "label": "No Asteroids Strategy",
+          "slug": "strategy",
+          "description": "No Asteroids Strategy explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated with full tables and tips."
+        },
+        {
+          "label": "No Asteroids Ps5",
+          "slug": "ps5",
+          "description": "Ps5 in No Asteroids on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Includes updated tables and progression tips."
+        },
+        {
+          "label": "No Asteroids Key",
+          "slug": "key",
+          "description": "Get more out of key in No Asteroids on PC and Steam: the mechanics that matter, a simple strategy to follow and the traps to avoid. Updated for Steam players."
+        },
+        {
+          "label": "No Asteroids Lance Or Slicer",
+          "slug": "lance-slicer",
+          "description": "No Asteroids Lance Or Slicer explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated for Steam players."
+        },
+        {
+          "label": "No Asteroids Second Wind",
+          "slug": "second-wind",
+          "description": "Second wind in No Asteroids on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Updated with full tables and tips."
+        },
+        {
           "label": "All No Asteroids Guides",
           "slug": "guides",
           "description": "Index of every No Asteroids Guides page."
@@ -233,32 +291,7 @@
       "url": "https://store.steampowered.com/app/5527800/",
       "title": "No Asteroids",
       "sourceType": "official"
-    },
-    {
-      "url": "https://noasteroidswiki.com/",
-      "title": "No Asteroids FAQ — Price, Save Location, Steam Deck & ...",
-      "sourceType": "guide"
-    },
-    {
-      "url": "https://noasteroids.th.gl/",
-      "title": "No Asteroids Endings: How to Get Every Ending",
-      "sourceType": "guide"
-    },
-    {
-      "url": "https://no-asteroidscodes.wiki/",
-      "title": "Gameplay, Mining Progression, Co-op and Is It Worth Playing?",
-      "sourceType": "guide"
-    },
-    {
-      "url": "https://ggguides.com/Guide/",
-      "title": "No Asteroids: Beginner Tips, Ship Upgrades and Gun Tests ...",
-      "sourceType": "guide"
-    },
-    {
-      "url": "https://www.whisperofthehouse.com/no-asteroids/",
-      "title": "No Asteroids Walkthrough & Guide: How to Win in 90 Days",
-      "sourceType": "guide"
     }
   ],
-  "lastReviewed": "2026-11-27"
+  "lastReviewed": "2026-11-30"
 }

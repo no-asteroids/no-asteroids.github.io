@@ -117,7 +117,9 @@
       "plasma-cutter",
       "walkthrough",
       "pickaxe",
-      "achievements"
+      "achievements",
+      "second-wind",
+      "lance-slicer"
     ],
     "lastReviewed": "2026-11-27"
   },
@@ -258,7 +260,8 @@
       "beginner-guide",
       "steam-deck",
       "plasma-cutter",
-      "achievements"
+      "achievements",
+      "second-wind"
     ],
     "lastReviewed": "2026-11-27"
   },
@@ -1648,7 +1651,8 @@
       "plasma-cutter",
       "missile-swarm",
       "beginner-guide",
-      "mining"
+      "mining",
+      "strategy"
     ],
     "lastReviewed": "2026-11-27"
   },
@@ -1766,8 +1770,512 @@
       "beginner-guide",
       "pickaxe",
       "co-op",
-      "missile-swarm"
+      "missile-swarm",
+      "strategy",
+      "ps5"
     ],
     "lastReviewed": "2026-11-27"
+  },
+  {
+    "enabled": true,
+    "slug": "strategy",
+    "pageType": "guide",
+    "navLabel": "Strategy",
+    "title": "No Asteroids Strategy Guide (2026) – How It Works & Tips",
+    "description": "No Asteroids Strategy explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated with full tables and tips.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Strategy Guide: How It Works & Best Tips",
+      "lead": "A practical No Asteroids strategy is to protect the ore you can bring back, then spend it on whatever helps clear the rock you still have left. Don't use a big sale as proof that you're making enough excavation progress. Air limits the time you can spend digging, and ship guns can fire while you work, so a longer outing and a purchase solve different problems. In co-op, agree on the purpose of a purchase before anyone spends the crew's money. The decision table and steps below show what to check before changing your route, buying gear, or sticking with your current setup."
+    },
+    "sections": [
+      {
+        "id": "judge-each-shift-by-rock-cleared-and-ore-brought-back",
+        "heading": "Judge Each Shift by Rock Cleared and Ore Brought Back",
+        "intro": "The main contract in No Asteroids gives you 90 in-game days to excavate 5,000,000 cubic meters. You mine while your air lasts, then return to the ship to sell your ore. The sale tells you what that haul earned for future upgrades. The volume removed tells you how much of the contract that shift completed.",
+        "paragraphs": [
+          "After each outing, note how much rock you cleared and how much ore you returned with. Compare each result with a similar shift, then use the difference to decide whether to repeat the route or change where you dig."
+        ],
+        "table": {
+          "caption": "No Asteroids Strategy at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Judge Each Shift by Rock Cleared and Ore Brought Back",
+              "The main contract in No Asteroids gives you 90 in-game days to excavate 5,000,000 cubic meters."
+            ],
+            [
+              "Buy a Ship Gun for the Work You Still Need to Clear",
+              "Ship guns can fire while you dig, so judge a purchase by whether it helps with the excavation still ahead."
+            ],
+            [
+              "Agree on the Crew's Next Purchase Before Spending",
+              "In No Asteroids co-op, the crew shares the money from ore sales, and the host controls who can spend it."
+            ],
+            [
+              "End a Solo Session With One Decision Ready for Next Time",
+              "The developer estimates six to nine hours for the solo main contract."
+            ]
+          ]
+        },
+        "bullets": [
+          "If you make a good sale but clear little rock, the route did its job as an ore run. The sale doesn't tell you whether the route is worth repeating for excavation. On the next outing, prioritize a stretch of rock you still need to remove and see whether you clear more.",
+          "If you clear a useful amount of rock but make a modest sale, the outing moved the contract forward. A small payout alone doesn't make the route a poor choice. If excavation is still your priority, keep the route. If you need funds for a purchase, make that the goal of a separate ore run."
+        ]
+      },
+      {
+        "id": "buy-a-ship-gun-for-the-work-you-still-need-to-clear",
+        "heading": "Buy a Ship Gun for the Work You Still Need to Clear",
+        "intro": "Ship guns can fire while you dig, so judge a purchase by whether it helps with the excavation still ahead. Before spending, name the task you want to improve, such as clearing rock during a familiar mining outing. Then note what you would keep doing with your current setup if you saved the money.",
+        "paragraphs": [
+          "After buying, compare the gun on a familiar outing. Keep the route and your approach as consistent as you can, then consider how the remaining excavation changed. A different route or one ore sale cannot show by itself whether the gun helped with clearing. If the comparison is unclear, keep your setup steady for another similar outing before deciding whether the purchase suits your plan."
+        ],
+        "bullets": [
+          "Before buying, write down the work you want the gun to help with.",
+          "Record the alternative you would use if you kept your current setup.",
+          "After buying, compare it on a familiar outing and focus on excavation progress."
+        ]
+      },
+      {
+        "id": "agree-on-the-crew-s-next-purchase-before-spending",
+        "heading": "Agree on the Crew's Next Purchase Before Spending",
+        "intro": "In No Asteroids co-op, the crew shares the money from ore sales, and the host controls who can spend it. Before anyone buys, name one candidate and finish this sentence together: \"We want this upgrade because on the next outing we expect to ___.\" Pick an outcome the whole crew can recognize, such as clearing a stubborn stretch of rock. Then agree on when to hold off: if that stretch isn't on the next route, save the money until the crew plans to work there.",
+        "paragraphs": [
+          "If everyone wants to clear the same stretch but some players favor a better hand tool and others want a ship gun, focus on the specific work that's slowing the crew down. Ask each side to point to where its choice would help. If neither can, keep the current gear and pay attention to that stretch on the next outing.",
+          "If half the crew wants to clear more rock and the other half wants to bring back more ore, put the gear debate aside. Decide which result takes priority on the next outing. Until that choice is made, the crew has no shared reason to pick one upgrade over another."
+        ]
+      },
+      {
+        "id": "end-a-solo-session-with-one-decision-ready-for-next-time",
+        "heading": "End a Solo Session With One Decision Ready for Next Time",
+        "intro": "The developer estimates six to nine hours for the solo main contract. Use that range to plan time across several sessions, not to judge whether you're ahead or behind. Before you quit, jot down three things: what you wanted to improve, what you changed, and what you'll check on your first outing back.",
+        "paragraphs": [
+          "For example, if you changed where you started digging to spend less time getting to fresh rock, note the new starting point and whether you'll use it again or give it another try before deciding."
+        ],
+        "bullets": [
+          "After a comparable outing, write down whether you'll keep the change and why. If the new starting point got you to fresh rock sooner under similar conditions, start there again next session.",
+          "After an inconclusive outing, pick one thing to hold steady next time. If you changed both your starting point and your tool, use the same tool when you compare starting points."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "How does strategy work in No Asteroids?",
+        "answer": "Treat a gear change as a choice about how to do the next bit of excavation, not as a reward you have to buy after a sale. Ore proceeds can buy better tools or ship guns. Before spending, decide what your current setup isn't doing well enough and whether a purchase would address that specific problem."
+      },
+      {
+        "question": "Is it worth planning your mining trips in No Asteroids?",
+        "answer": "Yes. When you try an unfamiliar route, give yourself a turnaround point before committing to another dig. Your air has to last through the return as well as the time you spend mining. If the way back is taking longer than you expected, turn the outing into a scouting trip rather than trying to salvage it with one more haul."
+      },
+      {
+        "question": "What should a crew change after losing a haul?",
+        "answer": "If someone missed the departing lander, change the return plan before changing the equipment plan. Missing it means a blackout and the loss of the cargo that player carried. The size of the lost haul won't tell you whether your gear was holding you back; get a clean return before you use the next outing to judge that."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "ps5",
+      "plasma-cutter",
+      "key",
+      "pickaxe"
+    ],
+    "lastReviewed": "2026-11-30"
+  },
+  {
+    "enabled": true,
+    "slug": "ps5",
+    "pageType": "guide",
+    "navLabel": "Ps5",
+    "title": "No Asteroids Ps5 Explained (2026) – Mechanics & Best Tips",
+    "description": "Ps5 in No Asteroids on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Includes updated tables and progression tips.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Ps5 Explained: Mechanics, Tips & Mistakes",
+      "lead": "Looking for a No Asteroids PS5 release? The Steam listing gives Windows PC requirements but does not list a PlayStation 5 version. Steam’s full controller support describes how you can play on PC; it does not mean you can install the game on a PS5. If you’re deciding where to buy it, look for a PlayStation Store listing that explicitly names PS5. If you’re planning to play with friends, check which platforms can join the same session before relying on Steam’s cross-platform multiplayer label."
+    },
+    "sections": [
+      {
+        "id": "steam-lists-no-asteroids-for-windows-not-ps5",
+        "heading": "Steam Lists No Asteroids for Windows, Not PS5",
+        "intro": "Unruled Games is both the developer and publisher of No Asteroids on Steam. The listing gives November 24, 2026 as the release date for the Windows PC edition. That date applies to Steam; it neither sets a PS5 release date nor rules out a future port.",
+        "paragraphs": [
+          "To identify the right game if you find a similarly named listing, check its premise as well as its title. No Asteroids is a first-person mining sim about excavating an asteroid before it hits Earth. You dig for ore, sell what you bring back, and put the proceeds toward upgrades, including ship guns that help break up the rock while you mine.",
+          "When searching the PlayStation Store, open the full product page rather than relying on the search result. Check that the title is No Asteroids, compare the publisher with Unruled Games, and read the platform label on the specific edition you plan to buy. If you find a matching PS5 listing, use its own release date and availability details to decide whether you can buy it now or need to wait. If your only match is the Windows listing on Steam, hold off on buying that copy if you intend to play on PS5."
+        ],
+        "table": {
+          "caption": "No Asteroids Ps5 at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Steam Lists No Asteroids for Windows, Not PS5",
+              "Unruled Games is both the developer and publisher of No Asteroids on Steam."
+            ],
+            [
+              "Full Controller Support Does Not Confirm DualSense Features",
+              "Steam lists full controller support for No Asteroids, but the listing does not specify whether the PC version supports the DualSense over USB or…"
+            ],
+            [
+              "Steam’s Cross-Platform Label Does Not Identify PS5 as a Supported Platform",
+              "Steam lists Cross-Platform Multiplayer for No Asteroids, but that feature label does not specify which platforms can play together."
+            ]
+          ]
+        }
+      },
+      {
+        "id": "full-controller-support-does-not-confirm-dualsense-features",
+        "heading": "Full Controller Support Does Not Confirm DualSense Features",
+        "intro": "Steam lists full controller support for No Asteroids, but the listing does not specify whether the PC version supports the DualSense over USB or Bluetooth, shows PlayStation button prompts, or uses haptic feedback and adaptive triggers.",
+        "paragraphs": [
+          "If you already own a DualSense and are considering the PC version, decide whether you need basic controls or the features you use on your console. If the controller is your only way to play, look for confirmation that it works with your preferred connection before buying. If you're comfortable switching to mouse and keyboard, Steam lists that as an input option too.",
+          "If you have access to the PC version, test the controller with the connection you actually plan to use. Start at the title screen, then check it during play. Getting past the menu tells you the game receives some input; it doesn't tell you whether the controls and prompts are comfortable to use."
+        ],
+        "bullets": [
+          "Navigate the menus without a mouse, then check that both sticks and the buttons you need respond during play.",
+          "Compare the on-screen prompts with the buttons on your controller before relying on them.",
+          "If haptics or adaptive triggers matter to you, check them separately. Working buttons don't tell you whether either feature is supported."
+        ]
+      },
+      {
+        "id": "steam-s-cross-platform-label-does-not-identify-ps5-as-a-supported-platform",
+        "heading": "Steam’s Cross-Platform Label Does Not Identify PS5 as a Supported Platform",
+        "intro": "Steam lists Cross-Platform Multiplayer for No Asteroids, but that feature label does not specify which platforms can play together. It does not confirm that a PS5 player can join a Steam session, or that progress carries between versions.",
+        "paragraphs": [
+          "Before your crew buys the game, have each player identify the platform and version they plan to use. Then check for confirmation that this exact platform pairing supports multiplayer. A general cross-platform label is not enough to establish compatibility.",
+          "If one player is considering PS5, look for an official PlayStation Store listing and platform-specific multiplayer details. The supplied Steam listing does not identify PS5 as a supported platform or explain whether shared progress is available. Confirm both points before planning a cross-platform session."
+        ]
+      }
+    ],
+    "faq": [],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "key",
+      "strategy",
+      "lance-slicer",
+      "plasma-cutter"
+    ],
+    "lastReviewed": "2026-11-30"
+  },
+  {
+    "enabled": true,
+    "slug": "key",
+    "pageType": "guide",
+    "navLabel": "Key",
+    "title": "No Asteroids Key (2026) – Tips & Strategy – Full Steam Guide",
+    "description": "Get more out of key in No Asteroids on PC and Steam: the mechanics that matter, a simple strategy to follow and the traps to avoid. Updated for Steam players.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Key: Strategy, Key Mechanics & What to Avoid",
+      "lead": "The supplied No Asteroids listing describes a mining contract, but it does not explain a key item or key mechanic. The confirmed progression is to excavate the asteroid, sell ore aboard the ship, and use the proceeds for better tools or ship guns. That gives you a practical way to judge any key-related claim: check whether the game identifies what the key unlocks and how it affects this mining-and-upgrade cycle before spending time or resources. The sections below summarize the confirmed progression, co-op spending rules, and a simple checklist for evaluating a key strategy."
+    },
+    "sections": [
+      {
+        "id": "how-no-asteroids-progression-connects-mining-ore-sales-and-upgrades",
+        "heading": "How No Asteroids Progression Connects Mining, Ore Sales, and Upgrades",
+        "intro": "The main contract sets a target of excavating 5,000,000 m³ of asteroid within 90 in-game days. A mining run is limited by your air, so the practical progression links time spent digging with returning to the ship to sell ore. The proceeds fund better tools or ship guns, which can fire while you dig. The listing does not identify a key item or explain a key mechanic, so use this confirmed progression as context when judging any key-related claim.",
+        "paragraphs": [
+          "Selling ore connects each trip to the next upgrade decision. Better tools and ship guns are both listed as purchases, but their prices, specific effects, and unlock conditions are not given here. Check the in-game description and cost before committing proceeds, then judge the purchase against the work you still need to do on the contract. A claim about a key should name its displayed effect and explain how that effect fits this mining-and-upgrade progression.",
+          "Keep the contract target and time limit in view when weighing advice. The listing confirms the broad sequence of mining, selling, and buying equipment, but it does not establish a key’s role in that sequence. If the game does not show a clear key label and outcome, continue using the visible contract and upgrade information to guide your next decision."
+        ],
+        "table": {
+          "caption": "No Asteroids Key at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "How No Asteroids Progression Connects Mining, Ore Sales, and Upgrades",
+              "The main contract sets a target of excavating 5,000,000 m³ of asteroid within 90 in-game days."
+            ],
+            [
+              "What Co-op Changes About Spending on Upgrades",
+              "No Asteroids supports online co-op for up to eight players."
+            ],
+            [
+              "How to Evaluate a Key Strategy Before Acting on It",
+              "If a No Asteroids tip tells you to use a key, match its wording to what you see in-game before following it."
+            ],
+            [
+              "Plan Progress Around the Main Contract’s Scope",
+              "The developer estimates six to nine hours of play for the solo main contract in No Asteroids."
+            ]
+          ]
+        },
+        "bullets": [
+          "Mine while your air lasts, then return to the ship to sell the ore.",
+          "Use sale proceeds for better tools or ship guns that fire as you dig.",
+          "Before following key advice, check the in-game label, stated effect, and any displayed cost or condition."
+        ]
+      },
+      {
+        "id": "what-co-op-changes-about-spending-on-upgrades",
+        "heading": "What Co-op Changes About Spending on Upgrades",
+        "intro": "No Asteroids supports online co-op for up to eight players. Ore proceeds are shared across the crew, while the host controls spending permissions. Before planning an upgrade, check with the host about who can make purchases and agree on how the shared proceeds should be used. That keeps one player’s purchase from surprising the rest of the crew.",
+        "paragraphs": [
+          "The campaign is stored in the host’s save, so progress belongs to that host’s session. Keep returning to the same host when you want to continue the campaign together. During a mining run, make sure everyone boards the departing lander. Missing it causes a blackout and cargo loss, which can erase the value of a shared haul and delay the crew’s next purchase."
+        ],
+        "bullets": [
+          "Confirm the host’s spending permissions before the crew decides on an upgrade.",
+          "Coordinate purchases around the shared ore proceeds.",
+          "Return to the host’s campaign and board the lander before it departs."
+        ]
+      },
+      {
+        "id": "how-to-evaluate-a-key-strategy-before-acting-on-it",
+        "heading": "How to Evaluate a Key Strategy Before Acting on It",
+        "intro": "If a No Asteroids tip tells you to use a key, match its wording to what you see in-game before following it. A button beside an action tells you which input to press; it does not tell you to find an item. If the text instead names an item or requirement, use that exact wording rather than the tip’s shorthand.",
+        "paragraphs": [
+          "If the game describes an interaction, read the action and its result separately. The action tells you what to do now; the result tells you whether it helps with your current objective. If the game gives a requirement but doesn’t say how to meet it, don’t treat the requirement as a route to follow."
+        ],
+        "bullets": [
+          "If the game shows a cost or prerequisite, check whether you can meet it before committing resources.",
+          "If an interaction is free and reversible, compare what happens with what the tip promised before planning around it.",
+          "If you can’t match the tip to anything on screen, stick to your current objective rather than making a detour."
+        ]
+      },
+      {
+        "id": "plan-progress-around-the-main-contract-s-scope",
+        "heading": "Plan Progress Around the Main Contract’s Scope",
+        "intro": "The developer estimates six to nine hours of play for the solo main contract in No Asteroids. If you usually play for 90 minutes at a time, pencil in four to six sessions as a starting point. That estimate is for the whole solo contract, not an in-game deadline or a cue to start looking for a key after a certain number of hours.",
+        "paragraphs": [
+          "At the end of each session, check how much rock remains and use that to decide what to tackle next. Don't assume that halfway through your planned playtime means you're halfway through the contract. If you have a short session coming up, pick a specific stretch of excavation to work on rather than counting on that session to finish the job.",
+          "Other clients offer jobs after the main contract. If you want to keep playing once it's complete, set aside separate time for those jobs instead of counting them in the six-to-nine-hour estimate."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "What does the confirmed progression in No Asteroids involve?",
+        "answer": "The main contract is to excavate 5,000,000 m³ within 90 in-game days. Players mine while their air lasts, sell ore aboard the ship, and can spend the proceeds on better tools or ship guns that fire during digging."
+      },
+      {
+        "question": "How does upgrade spending work in online co-op?",
+        "answer": "The crew shares ore-sale proceeds, while the host controls spending permissions. Before the group commits its funds, agree on the purchase and make sure the host has allowed the relevant player to spend."
+      },
+      {
+        "question": "How long is the solo main contract estimated to take?",
+        "answer": "The developer estimates six to nine hours for the solo main contract. Treat that as a playtime estimate for planning sessions; it does not establish how a key works or when a key-related action should happen."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "lance-slicer",
+      "ps5",
+      "second-wind",
+      "strategy"
+    ],
+    "lastReviewed": "2026-11-30"
+  },
+  {
+    "enabled": true,
+    "slug": "lance-slicer",
+    "pageType": "guide",
+    "navLabel": "Lance Slicer",
+    "title": "No Asteroids Lance Or Slicer Guide (2026) – How It Works",
+    "description": "No Asteroids Lance Or Slicer explained on PC and Steam: how it works, what it affects, the best way to use it and mistakes to avoid. Updated for Steam players.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Lance Or Slicer Guide: How It Works & Best Tips",
+      "lead": "If you’re looking up “No Asteroids Lance or Slicer,” start by checking whether those words appear as separate choices or as part of one label. The Steam description doesn’t identify either name, so it doesn’t give you a reason to pick one over the other. If you see both options, read each description before comparing prices. If you can try both, use the same mining route and change only one piece of equipment at a time. The table and steps below show what to write down, how to compare the results, and what to check before spending."
+    },
+    "sections": [
+      {
+        "id": "match-lance-and-slicer-to-the-exact-in-game-labels",
+        "heading": "Match Lance and Slicer to the Exact In-Game Labels",
+        "intro": "Return to the in-game screen where you saw Lance or Slicer. Read the title of the entry first, then the text beneath it. If the wording came from a guide or a screenshot, use it to find the entry, but copy the full name from your own game rather than relying on shorthand.",
+        "paragraphs": [
+          "Return to the in-game screen where you saw Lance or Slicer. Read the title of the entry first, then the text beneath it. If the wording came from a guide or a screenshot, use it to find the entry, but copy the full name from your own game rather than relying on shorthand."
+        ],
+        "table": {
+          "caption": "No Asteroids Lance Or Slicer at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Match Lance and Slicer to the Exact In-Game Labels",
+              "Return to the in-game screen where you saw Lance or Slicer."
+            ],
+            [
+              "Check Whether Each Entry Is a Tool or a Ship Gun",
+              "No Asteroids offers better mining tools and ship guns, with guns able to fire while you dig."
+            ],
+            [
+              "Compare Both Options on the Same Excavation Task",
+              "If you can try both options in No Asteroids, time how long each takes to open a walkable passage."
+            ],
+            [
+              "Read the Price and Any Purchase Requirement Separately",
+              "If you can’t try both options before buying, separate three questions: What does each entry cost, can you buy it now, and does its description…"
+            ]
+          ]
+        },
+        "bullets": [
+          "If Lance and Slicer each have their own selectable entry, write down both full titles and compare the descriptions attached to those entries.",
+          "If both words appear in the title of a single entry, keep that title intact in your notes and read its description as written. Two words in one title do not give you two entries to compare.",
+          "If either word appears only in another entry's description, check which piece of equipment the sentence refers to. Look for that equipment by its full title before adding it to your comparison.",
+          "If you cannot find a matching entry, do not assume it is locked. A missing label does not tell you whether there is an unlock requirement."
+        ]
+      },
+      {
+        "id": "check-whether-each-entry-is-a-tool-or-a-ship-gun",
+        "heading": "Check Whether Each Entry Is a Tool or a Ship Gun",
+        "intro": "No Asteroids offers better mining tools and ship guns, with guns able to fire while you dig. That distinction matters when comparing equipment because a purchase may affect the tool you use for excavation or add ship fire alongside your digging. The broader progression connects mining within your air supply, selling ore aboard the ship, and spending those proceeds on equipment.",
+        "paragraphs": [
+          "Before comparing Lance and Slicer descriptions, record the category displayed for each entry, if one appears. Their names alone do not establish their equipment category or firing behavior."
+        ],
+        "bullets": [
+          "For an entry labeled as a mining tool, read its description for how you use it to excavate.",
+          "For an entry labeled as a ship gun, read its description for how its firing works alongside your digging.",
+          "If no category appears, record any explicit description of its use and leave the classification open.",
+          "Keep each entry’s category beside its description so your comparison accounts for the role each purchase would fill."
+        ]
+      },
+      {
+        "id": "compare-both-options-on-the-same-excavation-task",
+        "heading": "Compare Both Options on the Same Excavation Task",
+        "intro": "If you can try both options in No Asteroids, time how long each takes to open a walkable passage. Choose a landmark to dig toward and decide before you start what counts as finished: for example, reaching that landmark through an opening you can walk through without digging again.",
+        "paragraphs": [
+          "Pick two spots with comparable stretches of untouched rock. Start each run from a similar position and keep the rest of your loadout unchanged. Don't run the second trial through an opening you made in the first. Start the timer when you begin digging and stop when the passage meets your finish condition. Leave out travel to and from the excavation site. If a run gets interrupted, note what happened instead of treating the extra time as a difference between the options.",
+          "Make one row per run in your notes, using the four columns below. Compare times only when both runs met the same finish condition under similar conditions. If the faster run had less rock in the way, try again at more closely matched spots. One clean comparison tells you which option was faster on that passage, not which is better for every excavation task."
+        ],
+        "bullets": [
+          "Exact label: Copy the name shown in the game.",
+          "Task: Record the destination and what counted as a usable passage.",
+          "Excavation time: Log the time from the first dig to completion.",
+          "Differences: Note any uneven starting conditions or interruptions."
+        ]
+      },
+      {
+        "id": "read-the-price-and-any-purchase-requirement-separately",
+        "heading": "Read the Price and Any Purchase Requirement Separately",
+        "intro": "If you can’t try both options before buying, separate three questions: What does each entry cost, can you buy it now, and does its description address the excavation job you need done? A lower price only helps if the entry is available to you and suits the job.",
+        "paragraphs": [
+          "If you can’t try both options before buying, separate three questions: What does each entry cost, can you buy it now, and does its description address the excavation job you need done? A lower price only helps if the entry is available to you and suits the job."
+        ],
+        "bullets": [
+          "Write down the price shown beside each exact item label. If you see a separate purchase requirement, copy its wording as written rather than folding it into the price.",
+          "If an entry shows a requirement, check whether you’ve met it. If you can’t find the entry at all, don’t assume it’s locked or plan your spending around an unlock you haven’t seen.",
+          "Before confirming, match the selected label and displayed price against your notes. Then check the description against your immediate task. If you need to open a passage and the description doesn’t tell you whether the item helps with that, don’t let the lower price settle the choice."
+        ]
+      }
+    ],
+    "faq": [
+      {
+        "question": "Is Lance or Slicer worth buying if I can’t try either one first?",
+        "answer": "Keep your ore proceeds if neither description tells you what you’d gain for the job ahead. Better tools and ship guns draw from the money you earn selling ore, so compare each choice with keeping your current setup. A higher price on its own doesn’t tell you which option will help more."
+      },
+      {
+        "question": "Can another player buy the upgrade with our shared ore money?",
+        "answer": "The host controls spending permissions in online co-op, even though the crew shares the proceeds from ore sales. If the balance looks sufficient but a crewmate can’t complete the purchase, ask the host to check that player’s spending permission before assuming the equipment has a separate unlock requirement."
+      },
+      {
+        "question": "Does Steam’s controller support tell me which button uses the upgrade?",
+        "answer": "Steam lists full controller support for No Asteroids, but that label isn’t a button map for individual equipment. If you find the entry and can equip it, use any action prompt the game shows for that item rather than assuming it uses the same input as your current gear."
+      }
+    ],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "second-wind",
+      "key",
+      "beginner-guide",
+      "ps5"
+    ],
+    "lastReviewed": "2026-11-30"
+  },
+  {
+    "enabled": true,
+    "slug": "second-wind",
+    "pageType": "guide",
+    "navLabel": "Second Wind",
+    "title": "No Asteroids Second Wind Explained (2026) – Mechanics",
+    "description": "Second wind in No Asteroids on PC and Steam: how it works, step-by-step tips and what experienced players do differently. Updated with full tables and tips.",
+    "navVisible": false,
+    "parentSlug": "guides",
+    "hero": {
+      "eyebrow": "Guide",
+      "heading": "No Asteroids Second Wind Explained: Mechanics, Tips & Mistakes",
+      "lead": "What No Asteroids Second Wind does and how you get it are unclear. Don't count on it to extend a mining trip or protect your cargo. If you see the exact name in-game, note where it appears and read the full description before changing your route or spending ore proceeds. Pay attention to whether the text describes something to unlock, a condition to meet, or an effect that has already happened. The checklist below separates those clues and shows how to compare two attempts without risking a haul."
+    },
+    "sections": [
+      {
+        "id": "compare-two-attempts-without-cutting-your-air-reserve",
+        "heading": "Compare Two Attempts Without Cutting Your Air Reserve",
+        "intro": "Only compare attempts if the Second Wind description names a condition you can change safely and an outcome you can observe before you turn back. Pick a short, familiar route and decide how much air you normally leave for the return. Use that reserve as your cutoff on both trips, even if the outcome hasn't appeared yet.",
+        "paragraphs": [
+          "A difference between two trips is a clue, not a reason to spend more air. If you had to take a detour, switched tools, or started with a different amount of air, set that comparison aside. If neither trip shows the described outcome before your cutoff, leave the result open rather than staying out longer."
+        ],
+        "table": {
+          "caption": "No Asteroids Second Wind at a Glance",
+          "columns": [
+            "Topic",
+            "What you'll find"
+          ],
+          "rows": [
+            [
+              "Compare Two Attempts Without Cutting Your Air Reserve",
+              "Only compare attempts if the Second Wind description names a condition you can change safely and an outcome you can observe before you turn back."
+            ],
+            [
+              "Keep the Co-op Lander Deadline Unchanged",
+              "Keep the crew's usual return call when a Second Wind message appears."
+            ]
+          ]
+        },
+        "bullets": [
+          "On the first trip, leave the named condition unmet. Note whether the described outcome appears and, if it does, where you first notice it.",
+          "On the second trip, start with the same amount of air, bring the same equipment, and follow the same route. Meet the named condition without changing the rest of the trip.",
+          "Compare what you saw at the same point on the route, not just what you remember after returning."
+        ]
+      },
+      {
+        "id": "keep-the-co-op-lander-deadline-unchanged",
+        "heading": "Keep the Co-op Lander Deadline Unchanged",
+        "intro": "Keep the crew's usual return call when a Second Wind message appears. Missing the departing lander causes a blackout and cargo loss, so everyone should return on schedule while checking what the message describes.",
+        "paragraphs": [
+          "In online co-op with up to eight players, a message on one person's screen gives the crew something specific to check. Its reach across teammates remains unclear. If the entry describes an effect, ask the player who sees it to read the wording aloud and report the change they observed. Each teammate can then check their own screen for the same text or outcome."
+        ],
+        "bullets": [
+          "Have the player report when the message appeared and what changed immediately afterward, keeping observations separate from guesses about its effect.",
+          "Ask teammates to report whether they see the same message or a matching change before assuming the effect applies to everyone.",
+          "When the return call comes, head back to the lander and continue comparing observations aboard the ship.",
+          "Keep every player aboard for departure, even if someone wants to test whether Second Wind protects cargo."
+        ]
+      }
+    ],
+    "faq": [],
+    "screenshots": [],
+    "relatedSlugs": [
+      "",
+      "guides",
+      "beginner-guide",
+      "lance-slicer",
+      "co-op",
+      "key"
+    ],
+    "lastReviewed": "2026-11-30"
   }
 ]
